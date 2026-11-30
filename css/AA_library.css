@@ -1,4 +1,78 @@
-/* BOTONES */
+
+/* VARIABLES *********************/
+:root {
+
+    /* COLORES ************/
+    --color-primary: #5C068C;
+    --color-secondary: #FFFFFF;
+    --color-accent: #E5D4FF;
+    --color-tertiary: #C8E5FA;
+    --color-alert: #FCE45B;
+    --color-bg: #FFF8E8;
+
+    --color-media-green: #0E963F;
+    --color-media-lime: #E5FD7E;
+    --color-media-rose: #FFD9E7;
+    --color-media-gum: #D13D48;
+    --color-media-cerulean: #4973CF;
+    --color-media-rust: #962A0B;
+    --color-media-cyan: #0E90EC;
+    --color-media-tangerine: #F17B21;
+    --color-media-sand: #F7E6BE;
+    --color-media-concrete: #636D78;
+    --color-media-rock: #b4c6db;
 
 
-/* COMPONENTES */
+    /* TIPOGRAFIAS ********/
+    --typo-subbody: .875rem;
+    --typo-body: 1rem;
+    --typo-h6: 1.25rem;
+    --typo-h5: 1.5rem;
+    --typo-h4: 1.75rem;
+    --typo-h3: 2rem;
+    --typo-h2: 2.5rem;
+    --typo-h1: 3rem;
+    --typo-h0: 3.5rem;
+    --typo-hero: 6rem;
+
+}
+
+
+
+/* LOGO **************************/
+
+.Logo-m{
+    width: ;
+}
+
+
+
+/* ICONOS ************************/
+
+.Icon-s{
+    width: ;
+}
+
+
+
+/* LINKS *************************/
+
+.Link-s{
+    width: 100%;
+
+    .Link-s-label{
+        width: ;
+    }
+
+    .Icon-s{
+        width: ;
+    }
+}
+
+
+
+/* BOTONES **********************/
+
+
+
+/* COMPONENTES ******************/
