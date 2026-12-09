@@ -1,12 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portal Web institucional de la Universidad de La Laguna, centro público de educación superior e investigación en Canarias con más de 200 años de historia.">
     <title>Inicio. Universidad de La Laguna</title>
+    <link rel="icon" type="image/png" href="assets/general/favicon.png">
+    <link rel="stylesheet" href="css/biblioteca.css">
     <link rel="stylesheet" href="css/index.css">
-    <link rel="stylesheet" href="css/AA_library.css">
     <script src="js/index.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,82 +20,89 @@
         rel="stylesheet">
 </head>
 
+
+
 <body>
 
     <header class="Header">
 
-        <h1 class="">Universidad de La Laguna</h1> <!-- hidden? o h1 a Logo (img)? -->
-
-        <nav class="Header-utility">
-            <ul class="Header-utility-wrapper">
-                <li class="Header-utility-item">
-                    <a class="Link-s" title="Servicio de información" href="#"> <!-- El propóstio del "title" a parte de hover-label -->
-                        <p class="Link-s-label">Servicio de Información</p>
-                        <svg class="Icon-s" src="" alt="Icono información">
-                    </a>
-                </li>
-                <li class="Header-utility-item">
-                    <a class="Link-s" title="Selección de idioma" href="#">
-                        <p class="Link-s-label">Español</p>
-                        <!-- Cambiar texto según selección. Con Java? Acaso es <a>? -->
-                        <svg class="Icon-s" src="" alt="Icono flecha abajo">
+        <div class="Header-sticky">
+            <nav class="Header-utility">
+                <ul class="Header-utility-wrapper">
+                    <li class="Header-utility-item">
+                        <a class="Link-s" title="Servicio de información" href="#">
+                            <p class="Link-s-label">Servicio de Información</p>
+                            <svg class="Icon-s" src="assets/icons/arrow-down.svg"></svg>
+                        </a>
+                    </li>
+                    <li class="Header-utility-item">
+                        <a class="Link-s" title="Selección de idioma" href="#">
+                            <p class="Link-s-label">Español</p>
+                            <!-- Cambiar texto según selección. Con Java? Acaso es <a>? -->
+                            <svg class="Icon-s" src="assets/icons/arrow-down.svg"></svg>
                             <!-- Igual que antes. Teoría de formulario? Ver en el futuro? -->
-                    </a>
-                </li>
-            </ul>
-        </nav>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
 
-        <nav class="Header-main">
-            <ul class="Header-main-wrapper">
-                <li class="Header-main-logo">
-                    <a class="Logo-m" title="Logo ULL" href="#">
-                        <img class="Logo-media" src="" alt="Logo ULL">
-                    </a>
-                </li>
-                <ul class="Header-main-menu">
-                    <li class="Header-main-link">
-                        <a class="Button-m --menu" title="Universidad" href="#">
-                            <p class="Button-m-label">Universidad</p>
-                        </a>
+            <nav class="Header-main">
+                <ul class="Header-main-wrapper">
+                    <li class="Header-main-logo">
+                        <h1 class="Header-main-h1">
+                            <a class="Logo-m" title="Universidad de La Laguna" href="index.html">
+                                <img class="Logo-media" src="assets/general/logo-blanco.png"
+                                    alt="Logo ULL. Universidad de La Laguna">
+                            </a>
+                        </h1>
                     </li>
-                    <li class="Header-main-link">
-                        <a class="Button-m --menu" title="Estudios" href="#">
-                            <p class="Button-m-label">Estudios</p>
-                        </a>
+                    <li class="Header-main-menu">
+                        <ul class="Header-menu">
+                            <li class="Header-menu-link">
+                                <a class="Button-m Button-m--menu" title="Universidad" href="#">
+                                    <p class="Button-m-label">Universidad</p>
+                                </a>
+                            </li>
+                            <li class="Header-menu-link">
+                                <a class="Button-m Button-m--menu" title="Estudios" href="estudios.html">
+                                    <p class="Button-m-label">Estudios</p>
+                                </a>
+                            </li>
+                            <li class="Header-menu-link">
+                                <a class="Button-m Button-m--menu" title="Investigación" href="#">
+                                    <p class="Button-m-label">Investigación</p>
+                                </a>
+                            </li>
+                            <li class="Header-menu-link">
+                                <a class="Button-m Button-m--menu" title="Internacional" href="#">
+                                    <p class="Button-m-label">Internacional</p>
+                                </a>
+                            </li>
+                            <li class="Header-menu-link">
+                                <a class="Button-m Button-m--menu" title="Vida universitaria" href="#">
+                                    <p class="Button-m-label">Vida universitaria</p>
+                                </a>
+                            </li>
+                        </ul>
                     </li>
-                    <li class="Header-main-link">
-                        <a class="Button-m --menu" title="Investigación" href="#">
-                            <p class="Button-m-label">Investigación</p>
-                        </a>
-                    </li>
-                    <li class="Header-main-link">
-                        <a class="Button-m --menu" title="Internacional" href="#">
-                            <p class="Button-m-label">Internacional</p>
-                        </a>
-                    </li>
-                    <li class="Header-main-link">
-                        <a class="Button-m --menu" title="Vida universitaria" href="#">
-                            <p class="Button-m-label">Vida universitaria</p>
-                        </a>
-                    </li>
+                    <ul class="Header-main-action">
+                        <li class="Header-action-button Header--search">
+                            <button class="Button-icon">
+                                <svg class="Icon-l" src="assets/icons/search.svg"></svg>
+                            </button>
+                        </li>
+                        <li class="Header-action-button Header--close">
+                            <button class="Button-icon">
+                                <svg class="Icon-l" src="assets/icons/cross.svg"></svg>
+                            </button>
+                        </li>
+                    </ul>
                 </ul>
-                <ul class="Header-main-action">
-                    <li class="Header-main-button">
-                        <button class="Button-icon">
-                            <svg class="Icon-l" src="" alt="Icono lupa">
-                        </button>
-                    </li>
-                    <li class="Header-main-button">
-                        <button class="Button-icon">
-                            <svg class="Icon-l" src="" alt="Icono cruz">
-                        </button>
-                    </li>
-                </ul>
-            </ul>
-        </nav>
+            </nav>
+        </div>
 
         <nav class="Header-megamenu">
-            <section class="Megamenu-section">
+            <section class="Megamenu-section Megamenu--university">
                 <div class="Megamenu-content">
                     <nav class="Megamenu-column">
                         <h2 class="Megamenu-column-title">Información general</h2>
@@ -254,19 +264,20 @@
                     <div class="Megamenu-media-wrapper">
                         <article class="Megamenu-promo">
                             <div class="Megamenu-promo-info">
-                                <h4 class="Megamnu-promo-title">Convocatorias abiertas</h4>
-                                <p class="Megamenu-promo-body">Apoya e impulsa el talento de la ULL. Consulta el Programa de Mecenazgo 2027 y las últimas convocatorias activas.</p>
+                                <h3 class="Megamenu-promo-title">Convocatorias abiertas</h3>
+                                <p class="Megamenu-promo-body">Apoya e impulsa el talento de la ULL. Consulta el
+                                    Programa de Mecenazgo 2027 y las últimas convocatorias activas.</p>
                             </div>
-                            <a class="Button-m" title="Participa en convocatorias abiertas" href="#">
+                            <a class="Button-m Button-m--secondary" title="Participa en convocatorias abiertas"
+                                href="#">
                                 <p class="Button-m-label">Descubre cómo participar</p>
-                                <svg class="Icon-m" src="" alt="Icono flecha arriba-derecha">
+                                <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
                             </a>
                         </article>
                     </div>
-                    <img class="Megamenu-media-img" src="" alt="">
                 </div>
             </section>
-            <section class="Megamenu-section">
+            <section class="Megamenu-section Megamenu--studies">
                 <div class="Megamenu-content">
                     <nav class="Megamenu-column">
                         <h2 class="Megamenu-column-title">Oferta principal</h2>
@@ -424,23 +435,24 @@
                         </ul>
                     </nav>
                 </div>
-                <div class="Megamenu-media">
+                <div class="Megamenu-media"> <!-- Mejor bg-image que img suelta para estilizar como fondo, no? -->
                     <div class="Megamenu-media-wrapper">
                         <article class="Megamenu-promo">
                             <div class="Megamenu-promo-info">
-                                <h4 class="Megamnu-promo-title">Expande tu perfil</h4>
-                                <p class="Megamenu-promo-body">Formación abierta todo el año. Súmate a los nuevos cursos de extensión y ciclos culturales, y completa tu formación con prácticas externas, idiomas y microcredenciales.</p>
+                                <h3 class="Megamenu-promo-title">Expande tu perfil</h3>
+                                <p class="Megamenu-promo-body">Formación abierta todo el año. Súmate a los nuevos cursos
+                                    de extensión y ciclos culturales, y completa tu formación con prácticas externas,
+                                    idiomas y microcredenciales.</p>
                             </div>
-                            <a class="Button-m" title="" href="#">
+                            <a class="Button-m Button-m--secondary" title="" href="#">
                                 <p class="Button-m-label">Descubre toda nuestra oferta</p>
-                                <svg class="Icon-m" src="" alt="Icono flecha arriba-derecha">
+                                <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
                             </a>
                         </article>
                     </div>
-                    <img class="Megamenu-media-img" src="" alt="">
                 </div>
             </section>
-            <section class="Megamenu-section">
+            <section class="Megamenu-section Megamenu--research">
                 <div class="Megamenu-content">
                     <nav class="Megamenu-column">
                         <h2 class="Megamenu-column-title">Labor y Transferencia</h2>
@@ -483,7 +495,7 @@
                         </ul>
                     </nav>
                     <nav class="Megamenu-column">
-                        <h2 class="Megamenu-column-title">Gestión  y organización</h2>
+                        <h2 class="Megamenu-column-title">Gestión y organización</h2>
                         <ul class="Megamenu-column-menu">
                             <li class="Megamenu-column-link">
                                 <a class="Link-m" title="" href="#">
@@ -592,19 +604,20 @@
                     <div class="Megamenu-media-wrapper">
                         <article class="Megamenu-promo">
                             <div class="Megamenu-promo-info">
-                                <h4 class="Megamnu-promo-title">Ciencia y transferencia</h4>
-                                <p class="Megamenu-promo-body">Conocimiento que genera impacto. Explora institutos universitarios, grupos activos y servicios SEGAI, y publica en el repositorio institucional.</p>
+                                <h3 class="Megamenu-promo-title">Ciencia y transferencia</h3>
+                                <p class="Megamenu-promo-body">Conocimiento que genera impacto. Explora institutos
+                                    universitarios, grupos activos y servicios SEGAI, y publica en el repositorio
+                                    institucional.</p>
                             </div>
-                            <a class="Button-m" title="" href="#">
+                            <a class="Button-m Button-m--secondary" title="" href="#">
                                 <p class="Button-m-label">Explora nuestro Portal de Investigación</p>
-                                <svg class="Icon-m" src="" alt="Icono flecha arriba-derecha">
+                                <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
                             </a>
                         </article>
                     </div>
-                    <img class="Megamenu-media-img" src="" alt="">
                 </div>
             </section>
-            <section class="Megamenu-section">
+            <section class="Megamenu-section Megamenu--international">
                 <div class="Megamenu-content">
                     <nav class="Megamenu-column">
                         <h2 class="Megamenu-column-title">Movilidad</h2>
@@ -756,19 +769,20 @@
                     <div class="Megamenu-media-wrapper">
                         <article class="Megamenu-promo">
                             <div class="Megamenu-promo-info">
-                                <h4 class="Megamnu-promo-title">Conectividad global</h4>
-                                <p class="Megamenu-promo-body">El mundo es tu próximo campus. Solicita becas Erasmus+, estancias extracomunitarias y programas BIP, además de participar en proyectos como STARS-EU y alianzas como Learn África.</p>
+                                <h3 class="Megamenu-promo-title">Conectividad global</h3>
+                                <p class="Megamenu-promo-body">El mundo es tu próximo campus. Solicita becas Erasmus+,
+                                    estancias extracomunitarias y programas BIP, además de participar en proyectos como
+                                    STARS-EU y alianzas como Learn África.</p>
                             </div>
-                            <a class="Button-m" title="" href="#">
+                            <a class="Button-m Button-m--secondary" title="" href="#">
                                 <p class="Button-m-label">Conoce tus oportunidades</p>
-                                <svg class="Icon-m" src="" alt="Icono flecha arriba-derecha">
+                                <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
                             </a>
                         </article>
                     </div>
-                    <img class="Megamenu-media-img" src="" alt="">
                 </div>
             </section>
-            <section class="Megamenu-section">
+            <section class="Megamenu-section Megamenu--uniLife">
                 <div class="Megamenu-content">
                     <nav class="Megamenu-column">
                         <h2 class="Megamenu-column-title">Servicios</h2>
@@ -920,16 +934,17 @@
                     <div class="Megamenu-media-wrapper">
                         <article class="Megamenu-promo">
                             <div class="Megamenu-promo-info">
-                                <h4 class="Megamnu-promo-title">Convive la ULL</h4>
-                                <p class="Megamenu-promo-body">Sácale partido a la ULL. Disfruta de actividades deportivas, salas de estudio, alojamiento y ventajas de estudiante, además de nuestra oferta cultural a través de eventos, talleres, exposiciones y más.</p>
+                                <h3 class="Megamenu-promo-title">Convive la ULL</h3>
+                                <p class="Megamenu-promo-body">Sácale partido a la ULL. Disfruta de actividades
+                                    deportivas, salas de estudio, alojamiento y ventajas de estudiante, además de
+                                    nuestra oferta cultural a través de eventos, talleres, exposiciones y más.</p>
                             </div>
-                            <a class="Button-m" title="" href="#">
+                            <a class="Button-m Button-m--secondary" title="" href="#">
                                 <p class="Button-m-label">Consulta nuestra agenda</p>
-                                <svg class="Icon-m" src="" alt="Icono flecha arriba-derecha">
+                                <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
                             </a>
                         </article>
                     </div>
-                    <img class="Megamenu-media-img" src="" alt="">
                 </div>
             </section>
         </nav>
@@ -942,86 +957,93 @@
 
         <div class="Hero">
             <div class="Hero-carroussel">
-                <article class="Hero-article --hero1">
+                <article class="Hero-article Hero-article--v1">
                     <!-- Utilizar números ?? solo para ordenar lista de elementos iguales con estilo variable -->
                     <div class="Hero-article-content">
-                        <ul class="Hero-article-tags">
-                            <li class="Hero-article-label">
-                                <a class="Badge-m" title="Categoría de Salud" href="#">
-                                    <p class="Badge-m-label">Salud</p>
-                                </a>
-                            </li>
-                            <li class="Hero-article-label">
-                                <a class="Badge-m" title="Categoría de Bienestar" href="#">
-                                    <p class="Badge-m-label">Bienestar</p>
-                                </a>
-                            </li>
-                            <li class="Hero-article-label">
-                                <a class="Badge-m" title="Categoría de Sociedad" href="#">
-                                    <p class="Badge-m-label">Sociedad</p>
-                                </a>
-                            </li>
-                        </ul>
-                        <h4 class="Hero-article-title">Los latidos de una vida saludable</h3>
-                            <p class="Hero-article-body">El ejercicio, la genética, la edad, el sueño, la contaminación
+                        <div class="Hero-article-info">
+                            <ul class="Hero-article-tags">
+                                <li class="Hero-article-label">
+                                    <div class="Badge-m">
+                                        <p class="Badge-m-label">Salud</p>
+                                    </div>
+                                </li>
+                                <li class="Hero-article-label">
+                                    <div class="Badge-m">
+                                        <p class="Badge-m-label">Bienestar</p>
+                                    </div>
+                                </li>
+                                <li class="Hero-article-label">
+                                    <div class="Badge-m">
+                                        <p class="Badge-m-label">Sociedad</p>
+                                    </div>
+                                </li>
+                            </ul>
+                            <h4 class="Hero-article-title">Los latidos de una vida saludable</h4>
+                            <p class="Hero-article-body">El ejercicio, la genética, la edad, el sueño, la
+                                contaminación
                                 o
                                 las condiciones socioeconómicas son algunos de los factores que influyen en la salud
-                                cardiovascular, un problema sanitario que va mucho más allá de los hábitos individuales.
+                                cardiovascular, un problema sanitario que va mucho más allá de los hábitos
+                                individuales.
                             </p>
+                        </div>
                     </div>
                     <div class="Hero-article-media">
-                        <img class="Hero-img" src="" alt="">
+                        <img class="Hero-article-img" src="assets/media/dia-corazon.jpg" alt="">
                     </div>
                 </article>
-                <article class="Hero-article --hero2">
+                <article class="Hero-article Hero-article--v2">
                     <div class="Hero-article-content">
-                        <ul class="Hero-article-tags">
-                            <li class="Hero-article-label">
-                                <a class="Badge-m" title="Categoría de Historia" href="#">
-                                    <p class="Badge-m-label">Historia</p>
-                                </a>
-                            </li>
-                            <li class="Hero-article-label">
-                                <a class="Badge-m" title="Categoría de Política" href="#">
-                                    <p class="Badge-m-label">Política</p>
-                                </a>
-                            </li>
-                            <li class="Hero-article-label">
-                                <a class="Badge-m" title="Categoría de Actualidad" href="#">
-                                    <p class="Badge-m-label">Actualidad</p>
-                                </a>
-                            </li>
-                        </ul>
-                        <h4 class="Hero-article-title">“Que se repita, hay que ponerlo en cuarentena”</h3>
+                        <div class="Hero-article-info">
+                            <ul class="Hero-article-tags">
+                                <li class="Hero-article-label">
+                                    <div class="Badge-m">
+                                        <p class="Badge-m-label">Historia</p>
+                                    </div>
+                                </li>
+                                <li class="Hero-article-label">
+                                    <div class="Badge-m">
+                                        <p class="Badge-m-label">Política</p>
+                                    </div>
+                                </li>
+                                <li class="Hero-article-label">
+                                    <div class="Badge-m">
+                                        <p class="Badge-m-label">Actualidad</p>
+                                    </div>
+                                </li>
+                            </ul>
+                            <h4 class="Hero-article-title">“Que se repita, hay que ponerlo en cuarentena”</h4>
                             <p class="Hero-article-body">El historiador Carlos Malamud participa en Campus América para
                                 ofrecer un fino análisis de las relaciones políticas entre países, marcadas por la
                                 geoestrategia, las visiones hegemónicas y los desafíos tecnológicos, lo que hace difícil
                                 establecer paralelismos con el pasado.</p>
+                        </div>
                     </div>
                     <div class="Hero-article-media">
-                        <img class="Hero-img" src="" alt="">
+                        <img class="Hero-article-img" src="assets/media/carlos-malamud.jpg" alt="">
                     </div>
                 </article>
-                <article class="Hero-article --hero3">
+                <article class="Hero-article Hero-article--v3">
                     <div class="Hero-article-content">
-                        <ul class="Hero-article-tags">
-                            <li class="Hero-article-label">
-                                <a class="Badge-m" title="Categoría de Desarrollo" href="#">
-                                    <p class="Badge-m-label">Desarrollo</p>
-                                </a>
-                            </li>
-                            <li class="Hero-article-label">
-                                <a class="Badge-m" title="Categoría de Sociedad" href="#">
-                                    <p class="Badge-m-label">Sociedad</p>
-                                </a>
-                            </li>
-                            <li class="Hero-article-label">
-                                <a class="Badge-m" title="Categoría de Investigación" href="#">
-                                    <p class="Badge-m-label">Investigación</p>
-                                </a>
-                            </li>
-                        </ul>
-                        <h4 class="Hero-article-title">Investigar el futuro</h3>
+                        <div class="Hero-article-info">
+                            <ul class="Hero-article-tags">
+                                <li class="Hero-article-label">
+                                    <div class="Badge-m">
+                                        <p class="Badge-m-label">Desarrollo</p>
+                                    </div>
+                                </li>
+                                <li class="Hero-article-label">
+                                    <div class="Badge-m">
+                                        <p class="Badge-m-label">Sociedad</p>
+                                    </div>
+                                </li>
+                                <li class="Hero-article-label">
+                                    <div class="Badge-m">
+                                        <p class="Badge-m-label">Investigación</p>
+                                    </div>
+                                </li>
+                            </ul>
+                            <h4 class="Hero-article-title">Investigar el futuro</h4>
                             <p class="Hero-article-body">La Universidad de La Laguna ha captado más de 3,1 millones de
                                 euros
                                 en la convocatoria 2025 de ayudas a Proyectos de Generación del Conocimiento, que en
@@ -1029,31 +1051,35 @@
                                 edición permitirá impulsar 9 líneas de investigación que incorporan personal
                                 investigador en
                                 formación mediante contratos predoctorales.</p>
+                        </div>
                     </div>
                     <div class="Hero-article-media">
-                        <img class="Hero-img" src="" alt="">
+                        <img class="Hero-article-img" src="assets/media/adriana-jairo.jpg" alt="">
                     </div>
                 </article>
             </div>
             <div class="Hero-nav">
                 <!-- Mantiene mismo width que Hero-article-content pero no se mueve, está en z-1 ?? Cómo hacerlo bien?? -->
-                <div class="Status-bar"></div>
-                <nav class="Page-short">
-                    <div class="Page-control">
-                        <button class="Button-icon">
-                            <svg class="Icon-s" src="" alt="Icono flecha izquierda"></svg>
-                        </button>
-                        <button class="Button-icon">
-                            <svg class="Icon-s" src="" alt="Icono flecha derecha"></svg>
-                        </button>
-                    </div>
-                    <span class="Page-count">1 / 3</span>
-                    <!-- Cambiar según estado del widget 'Hero' articles. Ej.: 1/3 > 2/3 etc. // Usar <span> ?? -->
-                    <a class="Button-m" title="Leer el artículo" href="#">
-                        <p class="Button-m-label">Leer el artículo</p>
-                        <svg class="Icon-m" src="" alt="Icono flecha arriba-derecha">
-                    </a>
-                </nav>
+                <div class="Hero-nav-wrapper">
+                    <div class="Status-bar"></div>
+                    <nav class="Page-short">
+                        <div class="Page-control">
+                            <button class="Page-button">
+                                <svg class="Icon-m" src="assets/icons/arrow-left.svg"></svg>
+                            </button>
+                            <button class="Page-button">
+                                <svg class="Icon-m" src="assets/icons/arrow-right.svg"></svg>
+                            </button>
+                        </div>
+                        <span class="Page-count">1 / 3</span>
+                        <!-- Cambiar según estado del widget 'Hero' articles. Ej.: 1/3 > 2/3 etc. // Usar <span> ?? -->
+                        <a class="Button-m Button-m--secondary" title="Leer el artículo" href="#">
+                            <p class="Button-m-label">Leer el artículo</p>
+                            <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
+                        </a>
+                    </nav>
+                </div>
+                <div class="Hero-nav-clear"></div>
             </div>
         </div>
 
@@ -1064,25 +1090,25 @@
                 <li class="Quickmenu-item">
                     <a class="Button-l" title="Portal de servicios" href="#">
                         <p class="Button-l-label">Portal de servicios</p>
-                        <svg class="Icon-m" src="" alt="Icono flecha derecha">
+                        <svg class="Icon-m" src="assets/icons/arrow-right.svg"></svg>
                     </a>
                 </li>
                 <li class="Quickmenu-item">
                     <a class="Button-l" title="Campus virtual" href="#">
                         <p class="Button-l-label">Campus virtual</p>
-                        <svg class="Icon-m" src="" alt="Icono flecha derecha">
+                        <svg class="Icon-m" src="assets/icons/arrow-right.svg"></svg>
                     </a>
                 </li>
                 <li class="Quickmenu-item">
                     <a class="Button-l" title="Sede electrónica" href="#">
                         <p class="Button-l-label">Sede electrónica</p>
-                        <svg class="Icon-m" src="" alt="Icono flecha derecha">
+                        <svg class="Icon-m" src="assets/icons/arrow-right.svg"></svg>
                     </a>
                 </li>
                 <li class="Quickmenu-item">
-                    <a class="Button-l" title="Futuros alumnos" href="#">
+                    <a class="Button-l Button-l--last" title="Futuros alumnos" href="#">
                         <p class="Button-l-label">Futuros alumnos</p>
-                        <svg class="Icon-m" src="" alt="Icono flecha derecha">
+                        <svg class="Icon-m" src="assets/icons/arrow-right.svg"></svg>
                     </a>
                 </li>
             </ul>
@@ -1090,181 +1116,238 @@
 
 
         <div class="Portfolio">
-            <div class="Portfolio-wrapper">
-                <nav class="Portfolio-offer">
-                    <h2 class="Offer-title">Estudia en la ULL</h2>
-                    <ul class="Offer-nav">
-                        <li class="Offer-nav-item">
-                            <a class="Button-xl" title="Grados y Dobles grados" href="#">
-                                <p class="Button-xl-label">Grados y Dobles grados</p>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                        <li class="Offer-nav-item">
-                            <a class="Button-xl" title="Microgrados" href="#">
-                                <p class="Button-xl-label">Microgrados</p>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                        <li class="Offer-nav-item">
-                            <a class="Button-xl" title="Másteres" href="#">
-                                <p class="Button-xl-label">Másteres</p>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                        <li class="Offer-nav-item">
-                            <a class="Button-xl" title="Doctorados" href="#">
-                                <p class="Button-xl-label">Doctorados</p>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                        <li class="Offer-nav-item">
-                            <a class="Button-xl" title="Otros estudios" href="#">
-                                <p class="Button-xl-label">Otros estudios</p>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                    </ul>
-                </nav>
-                <div class="Portfolio-projects">
-                    <h2 class="Projects-title">Proyectos destacados</h2>
-                    <div class="Projects-wrapper">
+            <nav class="Portfolio-offer">
+                <h2 class="Offer-title">Estudia en la ULL</h2>
+                <ul class="Offer-nav">
+                    <li class="Offer-nav-item">
+                        <a class="Button-xl" title="Grados y Dobles grados" href="#">
+                            <p class="Button-xl-label">Grados y Dobles grados</p>
+                            <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                        </a>
+                    </li>
+                    <li class="Offer-nav-item">
+                        <a class="Button-xl" title="Microgrados" href="#">
+                            <p class="Button-xl-label">Microgrados</p>
+                            <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                        </a>
+                    </li>
+                    <li class="Offer-nav-item">
+                        <a class="Button-xl" title="Másteres" href="estudios.html">
+                            <p class="Button-xl-label">Másteres</p>
+                            <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                        </a>
+                    </li>
+                    <li class="Offer-nav-item">
+                        <a class="Button-xl" title="Doctorados" href="#">
+                            <p class="Button-xl-label">Doctorados</p>
+                            <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                        </a>
+                    </li>
+                    <li class="Offer-nav-item">
+                        <a class="Button-xl" title="Otros estudios" href="#">
+                            <p class="Button-xl-label">Otros estudios</p>
+                            <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="Portfolio-projects">
+                <h2 class="Projects-title">Proyectos destacados</h2>
+                <div class="Projects-wrapper">
+                    <div class="Projects-nav">
                         <nav class="Page-short">
-                            <a class="Button-m" title="Acceder al RIULL" href="#">
+                            <a class="Button-m Button-m--secondary" title="Acceder al RIULL" href="#">
                                 <p class="Button-m-label">Acceder al RIULL</p>
-                                <svg class="Icon-m" src="" alt="Icono flecha arriba-derecha">
+                                <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
                             </a>
                             <span class="Page-count">1 / 5</span>
                             <!-- Cambiar según estado del widget 'Hero' articles. Ej.: 1/3 > 2/3 etc. // Usar <span> ?? -->
                             <div class="Page-control">
-                                <button class="Button-icon">
-                                    <svg class="Icon-s" src="" alt="Icono flecha izquierda"></svg>
+                                <button class="Page-button">
+                                    <svg class="Icon-m" src="assets/icons/arrow-left.svg"></svg>
                                 </button>
-                                <button class="Button-icon">
-                                    <svg class="Icon-s" src="" alt="Icono flecha derecha"></svg>
+                                <button class="Page-button">
+                                    <svg class="Icon-m" src="assets/icons/arrow-right.svg"></svg>
                                 </button>
                             </div>
                         </nav>
                         <div class="Status-bar"></div>
-                        <div class="Projects-carroussel">
-                            <article class="Card-a">
+                    </div>
+                    <div class="Projects-carroussel">
+                        <article class="Card-a">
+                            <div class="Card-a-media">
                                 <img class="Card-a-img" src="" alt="">
-                                <div class="Card-a-info">
-                                    <div class="Card-a-list">
-                                        <span class="Card-a-item">Desarrollo Regional</span>
-                                        <span class="Card-a-item">2026</span>
-                                    </div>
-                                    <h4 class="Card-a-title">Regulación europea sobre soberanía y seguridad alimentaria:
-                                        una referencia a Canarias</h4>
+                                <a class="Button-m" title="Leer el trabajo completo" href="#">
+                                    <p class="Button-m-label">Leer el trabajo completo</p>
+                                    <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
+                                </a>
+                            </div>
+                            <div class="Card-a-info">
+                                <div class="Card-a-list">
+                                    <span class="Card-a-item">Desarrollo Regional</span>
+                                    <span class="Card-a-item">2026</span>
                                 </div>
-                            </article>
-                            <article class="Card-a">
+                                <h4 class="Card-a-title">Regulación europea sobre soberanía y seguridad alimentaria:
+                                    una referencia a Canarias</h4>
+                            </div>
+                        </article>
+                        <article class="Card-a">
+                            <div class="Card-a-media">
                                 <img class="Card-a-img" src="" alt="">
-                                <div class="Card-a-info">
-                                    <div class="Card-a-list">
-                                        <span class="Card-a-item">Ing. Informática</span>
-                                        <span class="Card-a-item">2026</span>
-                                    </div>
-                                    <h4 class="Card-a-title">Software para la gestión de recogida de residuos urbanos
-                                    </h4>
+                                <a class="Button-m" title="Leer el trabajo completo" href="#">
+                                    <p class="Button-m-label">Leer el trabajo completo</p>
+                                    <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
+                                </a>
+                            </div>
+                            <div class="Card-a-info">
+                                <div class="Card-a-list">
+                                    <span class="Card-a-item">Ing. Informática</span>
+                                    <span class="Card-a-item">2026</span>
                                 </div>
-                            </article>
-                            <article class="Card-a">
+                                <h4 class="Card-a-title">Software para la gestión de recogida de residuos urbanos
+                                </h4>
+                            </div>
+                        </article>
+                        <article class="Card-a">
+                            <div class="Card-a-media">
                                 <img class="Card-a-img" src="" alt="">
-                                <div class="Card-a-info">
-                                    <div class="Card-a-list">
-                                        <span class="Card-a-item">Conservación y Restauración</span>
-                                        <span class="Card-a-item">2025</span>
-                                    </div>
-                                    <h4 class="Card-a-title">Camino Recto y Seguro para llegar al cielo: devocionario
-                                        del siglo XIX</h4>
+                                <a class="Button-m" title="Leer el trabajo completo" href="#">
+                                    <p class="Button-m-label">Leer el trabajo completo</p>
+                                    <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
+                                </a>
+                            </div>
+                            <div class="Card-a-info">
+                                <div class="Card-a-list">
+                                    <span class="Card-a-item">Conservación y Restauración</span>
+                                    <span class="Card-a-item">2025</span>
                                 </div>
-                            </article>
-                            <article class="Card-a">
+                                <h4 class="Card-a-title">Camino Recto y Seguro para llegar al cielo: devocionario
+                                    del siglo XIX</h4>
+                            </div>
+                        </article>
+                        <article class="Card-a">
+                            <div class="Card-a-media">
                                 <img class="Card-a-img" src="" alt="">
-                                <div class="Card-a-info">
-                                    <div class="Card-a-list">
-                                        <span class="Card-a-item">Nutrición</span>
-                                        <span class="Card-a-item">2026</span>
-                                    </div>
-                                    <h4 class="Card-a-title">Limitaciones y propuestas de mejora del sistema Nutri-Score
-                                        desde una perspectiva nutricional y de sostenibilidad</h4>
+                                <a class="Button-m" title="Leer el trabajo completo" href="#">
+                                    <p class="Button-m-label">Leer el trabajo completo</p>
+                                    <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
+                                </a>
+                            </div>
+                            <div class="Card-a-info">
+                                <div class="Card-a-list">
+                                    <span class="Card-a-item">Nutrición</span>
+                                    <span class="Card-a-item">2026</span>
                                 </div>
-                            </article>
-                            <article class="Card-a">
+                                <h4 class="Card-a-title">Limitaciones y propuestas de mejora del sistema Nutri-Score
+                                    desde una perspectiva nutricional y de sostenibilidad</h4>
+                            </div>
+                        </article>
+                        <article class="Card-a">
+                            <div class="Card-a-media">
                                 <img class="Card-a-img" src="" alt="">
-                                <div class="Card-a-info">
-                                    <div class="Card-a-list">
-                                        <span class="Card-a-item">Logopedia</span>
-                                        <span class="Card-a-item">2026</span>
-                                    </div>
-                                    <h4 class="Card-a-title">El papel del logopeda en los centros de mayores</h4>
+                                <a class="Button-m" title="Leer el trabajo completo" href="#">
+                                    <p class="Button-m-label">Leer el trabajo completo</p>
+                                    <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
+                                </a>
+                            </div>
+                            <div class="Card-a-info">
+                                <div class="Card-a-list">
+                                    <span class="Card-a-item">Logopedia</span>
+                                    <span class="Card-a-item">2026</span>
                                 </div>
-                            </article>
-                        </div>
+                                <h4 class="Card-a-title">El papel del logopeda en los centros de mayores</h4>
+                            </div>
+                        </article>
                     </div>
                 </div>
             </div>
         </div>
 
 
-        <section class="Promo-a">
-            <div class="Promo-a-nav">
+        <section class="Promo">
+            <div class="Promo-nav">
                 <div class="Status-bar"></div>
-                <nav class="Page-short">
-                    <div class="Page-control">
-                        <button class="Button-icon">
-                            <svg class="Icon-s" src="" alt="Icono flecha izquierda"></svg>
-                        </button>
-                        <button class="Button-icon">
-                            <svg class="Icon-s" src="" alt="Icono flecha derecha"></svg>
-                        </button>
+                <div class="Promo-nav-wrapper">
+                    <div class="Promo-nav-menu">
+                        <nav class="Page-short">
+                            <div class="Page-control">
+                                <button class="Page-button">
+                                    <svg class="Icon-m" src="assets/icons/arrow-left.svg"></svg>
+                                </button>
+                                <button class="Page-button">
+                                    <svg class="Icon-m" src="assets/icons/arrow-right.svg"></svg>
+                                </button>
+                            </div>
+                            <span class="Page-count">1 / 5</span>
+                            <!-- Cambiar según estado del widget 'Hero' articles. Ej.: 1/3 > 2/3 etc. // Usar <span> ?? -->
+                            <a class="Button-m Button-m--secondary" title="Más información" href="#">
+                                <p class="Button-m-label">Más información</p>
+                                <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
+                            </a>
+                        </nav>
                     </div>
-                    <span class="Page-count">1 / 5</span>
-                    <!-- Cambiar según estado del widget 'Hero' articles. Ej.: 1/3 > 2/3 etc. // Usar <span> ?? -->
-                    <a class="Button-m" title="Más información" href="#">
-                        <p class="Button-m-label">Más información</p>
-                        <svg class="Icon-m" src="" alt="Icono flecha arriba-derecha">
-                    </a>
-                </nav>
+                    <div class="Promo-nav-clear"></div>
+                </div>
             </div>
-            <div class="Promo-a-carroussel">
-                <article class="Promo-a-content">
-                    <h4 class="Promo-a-title">Géneros migrantes, sexilios y masculinidades</h4>
-                    <p class="Promo-a-body">II Congreso Internacional e Interdisciplinario Vidas (In)Vivibles</p>
-                    <a class="Badge-l" title="Fecha del evento" href="#">
-                        <p class="Badge-l-label">4-6 noviembre</p>
-                    </a>
+            <div class="Promo-carroussel">
+                <article class="Promo-article Promo-article--v1">
+                    <div class="Promo-wrapper">
+                        <div class="Promo-cut">
+                            <h4 class="Promo-title">Géneros migrantes, sexilios y masculinidades</h4>
+                            <p class="Promo-body">II Congreso Internacional e Interdisciplinario Vidas (In)Vivibles
+                            </p>
+                            <div class="Badge-l">
+                                <p class="Badge-l-label">4-6 noviembre</p>
+                            </div>
+                        </div>
+                    </div>
                 </article>
-                <article class="Promo-a-content">
-                    <h4 class="Promo-a-title">III Wax ma ko ci Wolof</h4>
-                    <p class="Promo-a-body">Curso de iniciación a la lengua y cultura wolof</p>
-                    <a class="Badge-l" title="Fecha del evento" href="#">
-                        <p class="Badge-l-label">31 octubre-12 diciembre</p>
-                    </a>
+                <article class="Promo-article Promo-article--v2">
+                    <div class="Promo-wrapper">
+                        <div class="Promo-cut">
+                            <h4 class="Promo-title">III Wax ma ko ci Wolof</h4>
+                            <p class="Promo-body">Curso de iniciación a la lengua y cultura wolof</p>
+                            <div class="Badge-l">
+                                <p class="Badge-l-label">31 octubre-12 diciembre</p>
+                            </div>
+                        </div>
+                    </div>
                 </article>
-                <article class="Promo-a-content">
-                    <h4 class="Promo-a-title">Ecojusticia, fronteras y desigualdades</h4>
-                    <p class="Promo-a-body">I Seminario Iberoamericano de Ecojusticia, fronteras y desigualdades</p>
-                    <a class="Badge-l" title="Fecha del evento" href="#">
-                        <p class="Badge-l-label">3-10 noviembre</p>
-                    </a>
+                <article class="Promo-article Promo-article--v3">
+                    <div class="Promo-wrapper">
+                        <div class="Promo-cut">
+                            <h4 class="Promo-title">Ecojusticia, fronteras y desigualdades</h4>
+                            <p class="Promo-body">I Seminario Iberoamericano de Ecojusticia, fronteras y desigualdades
+                            </p>
+                            <div class="Badge-l">
+                                <p class="Badge-l-label">3-10 noviembre</p>
+                            </div>
+                        </div>
+                    </div>
                 </article>
-                <article class="Promo-a-content">
-                    <h4 class="Promo-a-title">Mercadillo DARC de Invierno</h4>
-                    <p class="Promo-a-body">Espacio de encuentro y difusión del talento creativo universitario para
-                        descubrir y comprar creaciones únicas</p>
-                    <a class="Badge-l" title="Fecha del evento" href="#">
-                        <p class="Badge-l-label">18-26 noviembre</p>
-                    </a>
+                <article class="Promo-article Promo-article--v4">
+                    <div class="Promo-wrapper">
+                        <div class="Promo-cut">
+                            <h4 class="Promo-title">Mercadillo DARC de Invierno</h4>
+                            <p class="Promo-body">Espacio de encuentro y difusión del talento creativo universitario
+                                para descubrir y comprar creaciones únicas</p>
+                            <div class="Badge-l">
+                                <p class="Badge-l-label">18-26 noviembre</p>
+                            </div>
+                        </div>
+                    </div>
                 </article>
-                <article class="Promo-a-content">
-                    <h4 class="Promo-a-title">“Las fronteras de lo humano”, día de la Filosofía</h4>
-                    <p class="Promo-a-body">Invitación para valorar las características que consideramos propiamente
-                        humanas y cuáles son sus límites</p>
-                    <a class="Badge-l" title="Fecha del evento" href="#">
-                        <p class="Badge-l-label">19 noviembre</p>
-                    </a>
+                <article class="Promo-article Promo-article--v5">
+                    <div class="Promo-wrapper">
+                        <div class="Promo-cut">
+                            <h4 class="Promo-title">“Las fronteras de lo humano”, día de la Filosofía</h4>
+                            <p class="Promo-body">Invitación para valorar las características que consideramos
+                                propiamente humanas y cuáles son sus límites</p>
+                            <div class="Badge-l">
+                                <p class="Badge-l-label">19 noviembre</p>
+                            </div>
+                        </div>
+                    </div>
                 </article>
             </div>
         </section>
@@ -1272,7 +1355,7 @@
 
         <section class="Mission">
             <div class="Mission-media">
-                <img class="Mission-media-img" src="" alt="">
+                <img class="Mission-media-img" src="assets/media/dia-agricultura.jpg" alt="">
             </div>
             <div class="Mission-info">
                 <h3 class="Mission-title">Desde ocho pequeñas islas, respondemos preguntas enormes</h3>
@@ -1290,9 +1373,9 @@
                         <span class="Mission-stats-label">Planeta por transformar</span>
                     </li>
                 </ul>
-                <a class="Button-m" title="Página de Investigación" href="#">
+                <a class="Button-m Button-m--secondary" title="Página de Investigación" href="#">
                     <p class="Button-m-label">Nuestra labor investigadora</p>
-                    <svg class="Icon-m" src="" alt="Icono flecha arriba-derecha">
+                    <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
                 </a>
             </div>
         </section>
@@ -1300,33 +1383,36 @@
 
         <section class="Agenda">
             <div class="Agenda-nav">
-                <nav class="Page-short">
-                    <a class="Button-m" title="Acceder a la Agenda" href="#">
-                        <p class="Button-m-label">Acceder a la Agenda</p>
-                        <svg class="Icon-m" src="" alt="Icono flecha arriba-derecha">
-                    </a>
-                    <span class="Page-count">3 / 6</span>
-                    <!-- Cambiar según estado del widget 'Hero' articles. Ej.: 1/3 > 2/3 etc. // Usar <span> ?? -->
-                    <div class="Page-control">
-                        <button class="Button-icon">
-                            <svg class="Icon-s" src="" alt="Icono flecha izquierda"></svg>
-                        </button>
-                        <button class="Button-icon">
-                            <svg class="Icon-s" src="" alt="Icono flecha derecha"></svg>
-                        </button>
-                    </div>
-                </nav>
+                <div class="Agenda-nav-clear"></div>
+                <div class="Agenda-nav-wrapper">
+                    <nav class="Page-short">
+                        <a class="Button-m Button-m--secondary" title="Acceder a la Agenda" href="agenda.html">
+                            <p class="Button-m-label">Acceder a la Agenda</p>
+                            <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
+                        </a>
+                        <span class="Page-count">3 / 6</span>
+                        <!-- Cambiar según estado del widget 'Hero' articles. Ej.: 1/3 > 2/3 etc. // Usar <span> ?? -->
+                        <div class="Page-control">
+                            <button class="Page-button">
+                                <svg class="Icon-m" src="assets/icons/arrow-left.svg"></svg>
+                            </button>
+                            <button class="Page-button">
+                                <svg class="Icon-m" src="assets/icons/arrow-right.svg"></svg>
+                            </button>
+                        </div>
+                    </nav>
+                </div>
             </div>
             <div class="Agenda-content">
-                <h2 class="Agenda-title"></h2>
+                <h2 class="Agenda-title">Próximos eventos</h2>
                 <div class="Agenda-galery">
                     <div class="Agenda-galery-section">
                         <article class="Card-b">
-                            <div class="Card-b-top">
-                                <a class="Button-icon" title="Enlace de artículo" href="#">
-                                    <svg class="Icon-m" src="" alt="Icono lupa">
-                                </a>
+                            <div class="Card-b-media">
                                 <img class="Card-b-img" src="" alt="">
+                                <a class="Button-icon" title="Enlace de artículo" href="#">
+                                    <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
+                                </a>
                             </div>
                             <div class="Card-b-info">
                                 <span class="Card-b-date">9 de noviembre</span>
@@ -1334,11 +1420,11 @@
                             </div>
                         </article>
                         <article class="Card-b">
-                            <div class="Card-b-top">
-                                <a class="Button-icon" title="Enlace de artículo" href="#">
-                                    <svg class="Icon-m" src="" alt="Icono lupa">
-                                </a>
+                            <div class="Card-b-media">
                                 <img class="Card-b-img" src="" alt="">
+                                <a class="Button-icon" title="Enlace de artículo" href="#">
+                                    <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
+                                </a>
                             </div>
                             <div class="Card-b-info">
                                 <span class="Card-b-date">10 de noviembre</span>
@@ -1347,11 +1433,11 @@
                             </div>
                         </article>
                         <article class="Card-b">
-                            <div class="Card-b-top">
-                                <a class="Button-icon" title="Enlace de artículo" href="#">
-                                    <svg class="Icon-m" src="" alt="Icono lupa">
-                                </a>
+                            <div class="Card-b-media">
                                 <img class="Card-b-img" src="" alt="">
+                                <a class="Button-icon" title="Enlace de artículo" href="#">
+                                    <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
+                                </a>
                             </div>
                             <div class="Card-b-info">
                                 <span class="Card-b-date">10 de noviembre</span>
@@ -1362,10 +1448,10 @@
                     <div class="Agenda-galery-section">
                         <article class="Card-b">
                             <div class="Card-b-media">
-                                <a class="Button-icon" title="Enlace de artículo" href="#">
-                                    <svg class="Icon-m" src="" alt="Icono lupa">
-                                </a>
                                 <img class="Card-b-img" src="" alt="">
+                                <a class="Button-icon" title="Enlace de artículo" href="#">
+                                    <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
+                                </a>
                             </div>
                             <div class="Card-b-info">
                                 <span class="Card-b-date">10 a 12 de noviembre</span>
@@ -1374,10 +1460,10 @@
                         </article>
                         <article class="Card-b">
                             <div class="Card-b-media">
-                                <a class="Button-icon" title="Enlace de artículo" href="#">
-                                    <svg class="Icon-m" src="" alt="Icono lupa">
-                                </a>
                                 <img class="Card-b-img" src="" alt="">
+                                <a class="Button-icon" title="Enlace de artículo" href="#">
+                                    <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
+                                </a>
                             </div>
                             <div class="Card-b-info">
                                 <span class="Card-b-date">10 a 19 de noviembre</span>
@@ -1387,10 +1473,10 @@
                         </article>
                         <article class="Card-b">
                             <div class="Card-b-media">
-                                <a class="Button-icon" title="Enlace de artículo" href="#">
-                                    <svg class="Icon-m" src="" alt="Icono lupa">
-                                </a>
                                 <img class="Card-b-img" src="" alt="">
+                                <a class="Button-icon" title="Enlace de artículo" href="#">
+                                    <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
+                                </a>
                             </div>
                             <div class="Card-b-info">
                                 <span class="Card-b-date">23 y 24 de noviembre</span>
@@ -1405,220 +1491,247 @@
 
         <section class="Blog">
             <div class="Blog-nav">
-                <nav class="Page-short">
-                    <a class="Button-m" title="Acceder al Blog" href="#">
-                        <p class="Button-m-label">Acceder al Blog</p>
-                        <svg class="Icon-m" src="" alt="Icono flecha arriba-derecha">
-                    </a>
-                    <span class="Page-count">6 / 12</span>
-                    <!-- Cambiar según estado del widget 'Hero' articles. Ej.: 1/3 > 2/3 etc. // Usar <span> ?? -->
-                    <div class="Page-control">
-                        <button class="Button-icon">
-                            <svg class="Icon-s" src="" alt="Icono flecha izquierda"></svg>
-                        </button>
-                        <button class="Button-icon">
-                            <svg class="Icon-s" src="" alt="Icono flecha derecha"></svg>
-                        </button>
-                    </div>
-                </nav>
-            </div>
-            <h2 class="Agenda-title"></h2>
-            <div class="Blog-galery">
-                <div class="Blog-galery-section">
-                    <ul class="Blog-galery-column">
-                        <li class="Blog-galery-item">
-                            <a class="Preview-l" title="Titular de artículo" href="#">
-                                <div class="Preview-l-info">
-                                    <span class="Preview-l-date">6 de noviembre de 2026</span>
-                                    <h4 class="Preview-l-title">Bienvenida al nuevo alumnado de Doctorado para iniciarse
-                                        en el mundo de la ciencia</h4>
-                                </div>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                        <li class="Blog-galery-item">
-                            <a class="Preview-l" title="Titular de artículo" href="#">
-                                <div class="Preview-l-info">
-                                    <span class="Preview-l-date">6 de noviembre de 2026</span>
-                                    <h4 class="Preview-l-title">Las II Jornadas TECNOEDU 26 abren el debate sobre
-                                        menores y pantallas</h4>
-                                </div>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                        <li class="Blog-galery-item">
-                            <a class="Preview-l" title="Titular de artículo" href="#">
-                                <div class="Preview-l-info">
-                                    <span class="Preview-l-date">6 de noviembre de 2026</span>
-                                    <h4 class="Preview-l-title">Canarias recupera la memoria histórica de la disidencia
-                                        sexogenérica</h4>
-                                </div>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                    </ul>
-                    <ul class="Blog-galery-column">
-                        <li class="Blog-galery-item">
-                            <a class="Preview-l" title="Titular de artículo" href="#">
-                                <div class="Preview-l-info">
-                                    <span class="Preview-l-date">5 de noviembre de 2026</span>
-                                    <h4 class="Preview-l-title">Celebramos el Foro de Empleo “Mosaico de Oportunidades”
-                                    </h4>
-                                </div>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                        <li class="Blog-galery-item">
-                            <a class="Preview-l" title="Titular de artículo" href="#">
-                                <div class="Preview-l-info">
-                                    <span class="Preview-l-date">3 de noviembre de 2026</span>
-                                    <h4 class="Preview-l-title">13 plantas endémicas de muestran potencial analgésico y
-                                        antiinflamatorio</h4>
-                                </div>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                        <li class="Blog-galery-item">
-                            <a class="Preview-l" title="Titular de artículo" href="#">
-                                <div class="Preview-l-info">
-                                    <span class="Preview-l-date">30 de octubre de 2026</span>
-                                    <h4 class="Preview-l-title">Concluye el Campus América 2026</h4>
-                                </div>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                    </ul>
+                <div class="Blog-nav-clear"></div>
+                <div class="Blog-nav-wrapper">
+                    <nav class="Page-short">
+                        <a class="Button-m Button-m--secondary" title="Acceder al Blog" href="#">
+                            <p class="Button-m-label">Acceder al Blog</p>
+                            <svg class="Icon-m" src="assets/icons/arrow-upRight.svg"></svg>
+                        </a>
+                        <span class="Page-count">6 / 12</span>
+                        <!-- Cambiar según estado del widget 'Hero' articles. Ej.: 1/3 > 2/3 etc. // Usar <span> ?? -->
+                        <div class="Page-control">
+                            <button class="Page-button">
+                                <svg class="Icon-m" src="assets/icons/arrow-left.svg"></svg>
+                            </button>
+                            <button class="Page-button">
+                                <svg class="Icon-m" src="assets/icons/arrow-left.svg"></svg>
+                            </button>
+                        </div>
+                    </nav>
                 </div>
-                <div class="Blog-galery-section">
-                    <ul class="Blog-galery-column">
-                        <li class="Blog-galery-item">
-                            <a class="Preview-l" title="Titular de artículo" href="#">
-                                <div class="Preview-l-info">
-                                    <span class="Preview-l-date">30 de octubre de 2026</span>
-                                    <h4 class="Preview-l-title">Comparecencia en el Parlamento a favor del acuerdo de
-                                        financiación plurianual</h4>
-                                </div>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                        <li class="Blog-galery-item">
-                            <a class="Preview-l" title="Titular de artículo" href="#">
-                                <div class="Preview-l-info">
-                                    <span class="Preview-l-date">30 de octubre de 2026</span>
-                                    <h4 class="Preview-l-title">10 exitosos años de la Cátedra de Economía y Movilidad
-                                    </h4>
-                                </div>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                        <li class="Blog-galery-item">
-                            <a class="Preview-l" title="Titular de artículo" href="#">
-                                <div class="Preview-l-info">
-                                    <span class="Preview-l-date">29 de octubre de 2026</span>
-                                    <h4 class="Preview-l-title">Retos de la prevención, la atención y el bienestar
-                                        emocional</h4>
-                                </div>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                    </ul>
-                    <ul class="Blog-galery-column">
-                        <li class="Blog-galery-item">
-                            <a class="Preview-l" title="Titular de artículo" href="#">
-                                <div class="Preview-l-info">
-                                    <span class="Preview-l-date">29 de octubre de 2026</span>
-                                    <h4 class="Preview-l-title">Conferencia de Consejos Sociales de las Universidades
-                                        Públicas Canarias</h4>
-                                </div>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                        <li class="Blog-galery-item">
-                            <a class="Preview-l" title="Titular de artículo" href="#">
-                                <div class="Preview-l-info">
-                                    <span class="Preview-l-date">28 de octubre de 2026</span>
-                                    <h4 class="Preview-l-title">Especialistas de 12 países vienen a Tenerife para
-                                        abordar los retos del cambio climático</h4>
-                                </div>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                        <li class="Blog-galery-item">
-                            <a class="Preview-l" title="Titular de artículo" href="#">
-                                <div class="Preview-l-info">
-                                    <span class="Preview-l-date">26 de octubre de 2026</span>
-                                    <h4 class="Preview-l-title">Aprobados los nuevos criterios Oferta de Empleo Público
-                                        de profesorado</h4>
-                                </div>
-                                <svg class="Icon-l" src="" alt="Icono flecha derecha">
-                            </a>
-                        </li>
-                    </ul>
+            </div>
+            <div class="Blog-content">
+                <h2 class="Blog-title">Últimas noticias</h2>
+                <div class="Blog-galery">
+                    <div class="Blog-galery-section">
+                        <ul class="Blog-galery-line">
+                            <li class="Blog-galery-cut">
+                                <a class="Preview-l" title="Titular de artículo" href="#">
+                                    <div class="Preview-l-info">
+                                        <span class="Preview-l-sub">6 de noviembre de 2026</span>
+                                        <h4 class="Preview-l-title">Bienvenida al nuevo alumnado de Doctorado para
+                                            iniciarse
+                                            en el mundo de la ciencia</h4>
+                                    </div>
+                                    <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                                </a>
+                                <a class="Preview-l" title="Titular de artículo" href="#">
+                                    <div class="Preview-l-info">
+                                        <span class="Preview-l-sub">5 de noviembre de 2026</span>
+                                        <h4 class="Preview-l-title">Celebramos el Foro de Empleo “Mosaico de
+                                            Oportunidades”
+                                        </h4>
+                                    </div>
+                                    <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                                </a>
+                            </li>
+                        </ul>
+                        <ul class="Blog-galery-line">
+                            <li class="Blog-galery-cut">
+                                <a class="Preview-l" title="Titular de artículo" href="#">
+                                    <div class="Preview-l-info">
+                                        <span class="Preview-l-sub">6 de noviembre de 2026</span>
+                                        <h4 class="Preview-l-title">Las II Jornadas TECNOEDU 26 abren el debate sobre
+                                            menores y pantallas</h4>
+                                    </div>
+                                    <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                                </a>
+                                <a class="Preview-l Preview-l--reverse" title="Titular de artículo" href="#">
+                                    <div class="Preview-l-info">
+                                        <span class="Preview-l-sub">3 de noviembre de 2026</span>
+                                        <h4 class="Preview-l-title">13 plantas endémicas de muestran potencial
+                                            analgésico y
+                                            antiinflamatorio</h4>
+                                    </div>
+                                    <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                                </a>
+                            </li>
+                        </ul>
+                        <ul class="Blog-galery-line">
+                            <li class="Blog-galery-cut">
+                                <a class="Preview-l" title="Titular de artículo" href="#">
+                                    <div class="Preview-l-info">
+                                        <span class="Preview-l-sub">6 de noviembre de 2026</span>
+                                        <h4 class="Preview-l-title">Canarias recupera la memoria histórica de la
+                                            disidencia
+                                            sexogenérica</h4>
+                                    </div>
+                                    <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                                </a>
+                                <a class="Preview-l Preview-l--reverse" title="Titular de artículo" href="#">
+                                    <div class="Preview-l-info">
+                                        <span class="Preview-l-sub">30 de octubre de 2026</span>
+                                        <h4 class="Preview-l-title">Concluye el Campus América 2026</h4>
+                                    </div>
+                                    <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="Blog-galery-section">
+                        <ul class="Blog-galery-line">
+                            <li class="Blog-galery-cut">
+                                <a class="Preview-l" title="Titular de artículo" href="#">
+                                    <div class="Preview-l-info">
+                                        <span class="Preview-l-sub">30 de octubre de 2026</span>
+                                        <h4 class="Preview-l-title">Comparecencia en el Parlamento a favor del acuerdo
+                                            de
+                                            financiación plurianual</h4>
+                                    </div>
+                                    <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                                </a>
+                                <a class="Preview-l Preview-l--reverse" title="Titular de artículo" href="#">
+                                    <div class="Preview-l-info">
+                                        <span class="Preview-l-sub">29 de octubre de 2026</span>
+                                        <h4 class="Preview-l-title">Conferencia de Consejos Sociales de las
+                                            Universidades
+                                            Públicas Canarias</h4>
+                                    </div>
+                                    <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                                </a>
+                            </li>
+                        </ul>
+                        <ul class="Blog-galery-line">
+                            <li class="Blog-galery-cut">
+                                <a class="Preview-l" title="Titular de artículo" href="#">
+                                    <div class="Preview-l-info">
+                                        <span class="Preview-l-sub">30 de octubre de 2026</span>
+                                        <h4 class="Preview-l-title">10 exitosos años de la Cátedra de Economía y
+                                            Movilidad
+                                        </h4>
+                                    </div>
+                                    <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                                </a>
+                                <a class="Preview-l Preview-l--reverse" title="Titular de artículo" href="#">
+                                    <div class="Preview-l-info">
+                                        <span class="Preview-l-sub">28 de octubre de 2026</span>
+                                        <h4 class="Preview-l-title">Especialistas de 12 países vienen a Tenerife para
+                                            abordar los retos del cambio climático</h4>
+                                    </div>
+                                    <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                                </a>
+                            </li>
+                        </ul>
+                        <ul class="Blog-galery-line">
+                            <li class="Blog-galery-cut">
+                                <a class="Preview-l" title="Titular de artículo" href="#">
+                                    <div class="Preview-l-info">
+                                        <span class="Preview-l-sub">29 de octubre de 2026</span>
+                                        <h4 class="Preview-l-title">Retos de la prevención, la atención y el bienestar
+                                            emocional</h4>
+                                    </div>
+                                    <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                                </a>
+                                <a class="Preview-l Preview-l--reverse" title="Titular de artículo" href="#">
+                                    <div class="Preview-l-info">
+                                        <span class="Preview-l-sub">26 de octubre de 2026</span>
+                                        <h4 class="Preview-l-title">Aprobados los nuevos criterios Oferta de Empleo
+                                            Público
+                                            de profesorado</h4>
+                                    </div>
+                                    <svg class="Icon-l" src="assets/icons/arrow-right.svg"></svg>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </section>
+
+        <div class="Back-top">
+            <div class="Back-top-wrapper">
+                <a class="Button-icon Button-icon--top" title="Subir al principio de la página" href="#">
+                    <svg class="Icon-l" src="assets/icons/arrow-up.svg"></svg>
+                </a>
+            </div>
+        </div>
 
 
     </main>
 
 
     <footer class="Footer">
-        <div class="Footer-main">
-            <ul class="Footer-main-wrapper">
-                <li class="Footer-main-column">
-                    <a class="Logo-l" title="Logo ULL" href="#">
-                        <img class="Logo-media" src="" alt="Logo ULL">
+        <nav class="Footer-main">
+            <div class="Footer-main-wrapper">
+                <div class="Footer-main-left">
+                    <a class="Logo-l" title="Logo ULL" href="index.html">
+                        <img class="Logo-media" src="assets/general/logo-blanco.png" alt="Logo ULL">
                     </a>
-                    <p class="Footer-address"></p>
+                    <p class="Footer-address">Pabellón de Gobierno, C/ Padre Herrera S/N<br>Apartado Postal
+                        456<br>38200, San Cristóbal de La Laguna<br>Santa Cruz de Tenerife - España</p>
                     <div class="Footer-time">
-                        <span class="Time-days"></span>
-                        <span class="Time-hours"></span>
+                        <span class="Footer-time-days">Lunes a Viernes</span>
+                        <span class="Footer-time-hours">8:00h - 21:00h</span>
                     </div>
                     <ul class="Footer-rrss">
                         <li class="Footer-rrss-link">
-                            <a class="RRSS-link" title="Logo Facebook" href="#">
-                                <svg class="RRSS-media" src="" alt="Logo Facebook">
+                            <a class="Footer-rrss-icon" title="Logo Facebook"
+                                href="https://www.facebook.com/universidaddelalaguna" target="_blank"
+                                rel="noopener noreferrer">
+                                <svg class="Icon-m" src="assets/icons/facebook.svg"></svg>
                             </a>
                         </li>
                         <li class="Footer-rrss-link">
-                            <a class="RRSS-link" title="Logo Twitter" href="#">
-                                <svg class="RRSS-media" src="" alt="Logo Twitter">
+                            <a class="Footer-rrss-icon" title="Logo Twitter" href="https://x.com/ULL" target="_blank"
+                                rel="noopener noreferrer">
+                                <svg class="Icon-m" src="assets/icons/twitter.svg"></svg>
                             </a>
                         </li>
                         <li class="Footer-rrss-link">
-                            <a class="RRSS-link" title="Logo Instagram" href="#">
-                                <svg class="RRSS-media" src="" alt="Logo Instagram">
+                            <a class="Footer-rrss-icon" title="Logo Instagram"
+                                href="https://www.instagram.com/universidaddelalaguna" target="_blank"
+                                rel="noopener noreferrer">
+                                <svg class="Icon-m" src="assets/icons/instagram.svg"></svg>
                             </a>
                         </li>
                         <li class="Footer-rrss-link">
-                            <a class="RRSS-link" title="Logo Youtube" href="#">
-                                <svg class="RRSS-media" src="" alt="Logo Youtube">
+                            <a class="Footer-rrss-icon" title="Logo Youtube"
+                                href="https://www.youtube.com/user/canalull" target="_blank" rel="noopener noreferrer">
+                                <svg class="Icon-m" src="assets/icons/youtube.svg"></svg>
                             </a>
                         </li>
                         <li class="Footer-rrss-link">
-                            <a class="RRSS-link" title="Logo LinkedIn" href="#">
-                                <svg class="RRSS-media" src="" alt="Logo LinkedIn">
+                            <a class="Footer-rrss-icon" title="Logo LinkedIn"
+                                href="https://es.linkedin.com/school/universidad-de-la-laguna" target="_blank"
+                                rel="noopener noreferrer">
+                                <svg class="Icon-m" src="assets/icons/linkedin.svg"></svg>
                             </a>
                         </li>
                         <li class="Footer-rrss-link">
-                            <a class="RRSS-link" title="Logo TikTok" href="#">
-                                <svg class="RRSS-media" src="" alt="Logo TikTok">
+                            <a class="Footer-rrss-icon" title="Logo TikTok"
+                                href="https://www.tiktok.com/%40universidaddelalaguna" target="_blank"
+                                rel="noopener noreferrer">
+                                <svg class="Icon-m" src="assets/icons/tiktok.svg"></svg>
                             </a>
                         </li>
                         <li class="Footer-rrss-link">
-                            <a class="RRSS-link" title="Logo Bluesky" href="#">
-                                <svg class="RRSS-media" src="" alt="Logo Bluesky">
+                            <a class="Footer-rrss-icon" title="Logo Bluesky" href="https://bsky.app/profile/ull.es"
+                                target="_blank" rel="noopener noreferrer">
+                                <svg class="Icon-m" src="assets/icons/blueSky.svg"></svg>
                             </a>
                         </li>
                     </ul>
-                    <a class="Footer-mail" title="Correo electrónico del Servicio de Información" href="#">
-                        <span class="Footer-mail-label"></span>
+                    <a class="Footer-contact-link" title="Correo electrónico del Servicio de Información"
+                        href="mailto:sioinfo@ull.es">
+                        <span class="Footer-contact-label">sioinfo@ull.es</span>
                     </a>
-                    <a class="Footer-phone" title="Número de teléfono del Servicio de Información" href="#">
-                        <span class="Footer-phone-label"></span>
+                    <a class="Footer-contact-link" title="Número de teléfono del Servicio de Información"
+                        href="tel:+34922319000">
+                        <span class="Footer-contact-label">+34 922 31 90 00</span>
                     </a>
-                </li>
-                <nav class="Footer-main-column">
+                </div>
+                <div class="Footer-main-column">
                     <h2 class="Footer-column-title">Servicios</h2>
                     <ul class="Footer-column-menu">
                         <li class="Footer-column-link">
@@ -1626,59 +1739,59 @@
                                 <span class="Link-l-label">Portal de servicios</span>
                             </a>
                         </li>
-                        <li class="Footer-main-link">
+                        <li class="Footer-column-link">
                             <a class="Link-l" title="Campus Virtual" href="#">
                                 <span class="Link-l-label">Campus Virtual</span>
                             </a>
                         </li>
-                        <li class="Footer-main-link">
+                        <li class="Footer-column-link">
                             <a class="Link-l" title="Sede electrónica" href="#">
                                 <span class="Link-l-label">Sede electrónica</span>
                             </a>
                         </li>
-                        <li class="Footer-main-link">
+                        <li class="Footer-column-link">
                             <a class="Link-l" title="Fundación General" href="#">
                                 <span class="Link-l-label">Fundación General</span>
                             </a>
                         </li>
-                        <li class="Footer-main-link">
+                        <li class="Footer-column-link">
                             <a class="Link-l" title="Portal de estudiantes" href="#">
                                 <span class="Link-l-label">Portal de estudiantes</span>
                             </a>
                         </li>
-                        <li class="Footer-main-link">
+                        <li class="Footer-column-link">
                             <a class="Link-l" title="Alumni" href="#">
                                 <span class="Link-l-label">Alumni</span>
                             </a>
                         </li>
-                        <li class="Footer-main-link">
+                        <li class="Footer-column-link">
                             <a class="Link-l" title="Portal de convocatorias" href="#">
                                 <span class="Link-l-label">Portal de convocatorias</span>
                             </a>
                         </li>
-                        <li class="Footer-main-link">
+                        <li class="Footer-column-link">
                             <a class="Link-l" title="Boletín oficial" href="#">
                                 <span class="Link-l-label">Boletín oficial</span>
                             </a>
                         </li>
-                        <li class="Footer-main-link">
+                        <li class="Footer-column-link">
                             <a class="Link-l" title="Directorio" href="#">
                                 <span class="Link-l-label">Directorio</span>
                             </a>
                         </li>
-                        <li class="Footer-main-link">
+                        <li class="Footer-column-link">
                             <a class="Link-l" title="Biblioteca digital" href="#">
                                 <span class="Link-l-label">Biblioteca digital</span>
                             </a>
                         </li>
-                        <li class="Footer-main-link">
+                        <li class="Footer-column-link">
                             <a class="Link-l" title="Repositorio institucional" href="#">
                                 <span class="Link-l-label">Repositorio institucional</span>
                             </a>
                         </li>
                     </ul>
-                </nav>
-                <nav class="Footer-main-column">
+                </div>
+                <div class="Footer-main-column">
                     <h2 class="Footer-column-title">Centros y Equipos</h2>
                     <ul class="Footer-column-menu">
                         <li class="Footer-column-link">
@@ -1722,42 +1835,44 @@
                             </a>
                         </li>
                     </ul>
-                </nav>
-            </ul>
-        </div>
+                </div>
+            </div>
+        </nav>
 
         <nav class="Footer-utility">
             <ul class="Footer-utility-wrapper">
                 <li class="Footer-utility-item">
                     <p class="Footer-utility-credits">Univesidad de La Laguna ©2026. Todos los derechos reservados</p>
                 </li>
-                <ul class="Footer-utility-item">
-                    <li class="Footer-utility-link">
-                        <a class="Link-s" title="Cookies" href="#">
-                            <span class="Link-s-label">Cookies</span>
-                        </a>
-                    </li>
-                    <li class="Footer-utility-link">
-                        <a class="Link-s" title="Accesibilidad" href="#">
-                            <span class="Link-s-label">Accesibilidad</span>
-                        </a>
-                    </li>
-                    <li class="Footer-utility-link">
-                        <a class="Link-s" title="Aviso legal" href="#">
-                            <span class="Link-s-label">Aviso legal</span>
-                        </a>
-                    </li>
-                    <li class="Footer-utility-link">
-                        <a class="Link-s" title="Política de Privacidad" href="#">
-                            <span class="Link-s-label">Política de Privacidad</span>
-                        </a>
-                    </li>
-                    <li class="Footer-utility-link">
-                        <a class="Link-s" title="Canal de denuncias" href="#">
-                            <span class="Link-s-label">Canal de denuncias</span>
-                        </a>
-                    </li>
-                </ul>
+                <li class="Footer-utility-item">
+                    <ul class="Footer-utility-list">
+                        <li class="Footer-utility-link">
+                            <a class="Link-s" title="Cookies" href="#">
+                                <span class="Link-s-label">Cookies</span>
+                            </a>
+                        </li>
+                        <li class="Footer-utility-link">
+                            <a class="Link-s" title="Accesibilidad" href="#">
+                                <span class="Link-s-label">Accesibilidad</span>
+                            </a>
+                        </li>
+                        <li class="Footer-utility-link">
+                            <a class="Link-s" title="Aviso legal" href="#">
+                                <span class="Link-s-label">Aviso legal</span>
+                            </a>
+                        </li>
+                        <li class="Footer-utility-link">
+                            <a class="Link-s" title="Política de Privacidad" href="#">
+                                <span class="Link-s-label">Política de Privacidad</span>
+                            </a>
+                        </li>
+                        <li class="Footer-utility-link">
+                            <a class="Link-s" title="Canal de denuncias" href="#">
+                                <span class="Link-s-label">Canal de denuncias</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
             </ul>
         </nav>
     </footer>

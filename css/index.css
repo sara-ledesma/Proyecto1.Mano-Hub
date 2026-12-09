@@ -1,89 +1,601 @@
-:root {
-  font-size : 100%;
-  font-family : system-ui, sans-serif;
-  scroll-behavior : smooth;
+.Hero {
+    width: 100%;
+    min-height: 60vh;
+
+    position: relative;
+    z-index: 0;
+
+    .Hero-carroussel {
+        width: 100%;
+        min-height: 60vh;
+        /* NO ME HACE CASO CON "100%", why?? */
+
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: start;
+        align-items: start;
+        gap: 0rem;
+
+        overflow: hidden;
+
+        .Hero-article {
+            min-width: 100vw;
+            min-height: 60vh;
+            /* IGUAL: NO "100%", why?? */
+
+            display: grid;
+            grid-template-columns: .75fr 1.25fr;
+            gap: 0rem;
+
+            .Hero-article-content {
+                width: 100%;
+                background-color: var(--color-tertiary);
+
+                display: flex;
+                flex-flow: row nowrap;
+                justify-content: end;
+                align-items: start;
+
+                .Hero-article-info {
+                    width: 100%;
+                    max-width: 27rem;
+                    padding: 2rem 3rem 2rem 0rem;
+
+                    display: flex;
+                    flex-flow: column nowrap;
+                    justify-content: start;
+                    align-items: start;
+                    gap: 1.25rem;
+
+                    color: var(--color-primary);
+
+                    .Hero-article-tags {
+                        margin-bottom: .75rem;
+
+                        display: flex;
+                        flex-flow: row nowrap;
+                        justify-content: start;
+                        align-items: center;
+                        gap: .75rem;
+
+                        .Hero-article-label {
+
+                            .Badge-m {
+                                background-color: var(--color-primary);
+
+                                .Badge-m-label {
+                                    color: var(--color-secondary);
+                                }
+                            }
+                        }
+                    }
+
+                    .Hero-article-title {
+                        font-family: "Special Gothic Expanded One", sans-serif;
+                        font-size: var(--typo-h1);
+                        line-height: .9;
+                    }
+
+                    .Hero-article-body {
+                        font-family: "Inter Tight", sans-serif;
+                        font-size: var(--typo-h6);
+                        font-weight: 400;
+                        line-height: 1.2;
+                    }
+
+                }
+
+            }
+
+            .Hero-article-media {
+                width: 100%;
+
+                .Hero-article-img {
+                    min-height: 100%;
+                }
+            }
+        }
+
+        .Hero-article--v1 {
+
+            .Hero-article-content {
+                background-color: var(--color-media-green);
+
+                .Hero-article-info {
+                    color: var(--color-media-canary);
+
+                    .Hero-article-tags {
+
+                        .Hero-article-label {
+
+                            .Badge-m {
+                                background-color: var(--color-media-canary);
+
+                                .Badge-m-label {
+                                    color: var(--color-media-green);
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .Hero-article--v2 {
+
+            .Hero-article-content {
+                background-color: var(--color-media-rust);
+
+                .Hero-article-info {
+                    color: var(--color-media-sand);
+
+                    .Hero-article-tags {
+
+                        .Hero-article-label {
+
+                            .Badge-m {
+                                background-color: var(--color-media-sand);
+
+                                .Badge-m-label {
+                                    color: var(--color-media-rust);
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .Hero-article--v3 {
+
+            .Hero-article-content {
+                background-color: var(--color-media-cerulean);
+
+                .Hero-article-info {
+                    color: var(--color-media-lime);
+
+                    .Hero-article-tags {
+
+                        .Hero-article-label {
+
+                            .Badge-m {
+                                background-color: var(--color-media-lime);
+
+                                .Badge-m-label {
+                                    color: var(--color-media-cerulean);
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .Hero-nav {
+        min-width: 100vw;
+
+        display: grid;
+        grid-template-columns: .75fr 1.25fr;
+        gap: 0rem;
+
+        position: absolute;
+        bottom: 0;
+        z-index: 1;
+
+        .Hero-nav-wrapper {
+            width: 100%;
+            background-color: var(--color-primary);
+
+            display: flex;
+            flex-flow: column nowrap;
+            justify-content: start;
+            align-items: end;
+
+            .Page-short {
+                max-width: 24rem;
+            }
+        }
+
+        .Hero-nav-clear {
+            width: 100%;
+
+        }
+    }
 }
-* , *::before , *::after {
-  margin : 0;
-  padding : 0;
-  border : 0;
-  box-sizing : border-box;
-  vertical-align : baseline;
+
+.Quickmenu {
+    width: 100%;
+    background-color: var(--color-tertiary);
+    border-top: solid var(--color-primary) 1px;
+    border-bottom: solid var(--color-primary) 1px;
+
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+
+    .Quickmenu-wrapper {
+        width: 100%;
+        max-width: 1200px;
+
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 0rem;
+    }
 }
-*::before , *::after {
-  display : block;
+
+.Portfolio {
+    width: 100%;
+    margin-top: 6.5rem;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+
+    color: var(--color-primary);
+
+    .Portfolio-offer {
+        width: 100%;
+
+        display: flex;
+        flex-flow: column nowrap;
+        justify-content: start;
+        align-items: end;
+        gap: 3rem;
+
+        .Offer-title {
+            width: 100%;
+            max-width: 35rem;
+
+            font-family: "Montserrat", sans-serif;
+            font-size: var(--typo-body);
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .Offer-nav {
+            width: 100%;
+            border-top: solid var(--color-primary) 1px;
+            display: flex;
+            flex-flow: column nowrap;
+            justify-content: start;
+            align-items: start;
+
+            .Offer-nav-item {
+                width: 100%;
+                border-bottom: solid var(--color-primary) 1px;
+                display: flex;
+                flex-flow: row nowrap;
+                justify-content: end;
+                align-items: center;
+
+                transition: all .3s ease;
+
+                .Button-xl {
+                    width: 100%;
+                    max-width: 35rem;
+                }
+            }
+
+            .Offer-nav-item:hover {
+                background-color: var(--color-accent);
+
+                .Button-xl {
+                    background: none;
+                }
+            }
+        }
+    }
+
+    .Portfolio-projects {
+
+        display: flex;
+        flex-flow: column nowrap;
+        justify-content: start;
+        align-items: start;
+        gap: 3rem;
+
+        .Projects-title {
+            width: 100%;
+            max-width: 35rem;
+
+            font-family: "Montserrat", sans-serif;
+            font-size: var(--typo-body);
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .Projects-wrapper {
+
+            .Projects-nav {
+                background-color: var(--color-primary);
+
+                position: relative;
+
+                .Page-short {
+                    width: 100%;
+                    max-width: 35rem;
+                }
+
+                .Status-bar {
+                    position: absolute;
+                    bottom: -2;
+                    z-index: 1;
+                }
+            }
+
+            .Projects-carroussel {
+                display: flex;
+                flex-flow: row nowrap;
+                justify-content: start;
+                align-items: start;
+
+                overflow: hidden;
+
+                .Card-a {
+                    min-width: 100%;
+                }
+            }
+        }
+    }
 }
-img , picture , video , iframe , figure , canvas {
-  max-width : 100%;
-  display : block;
-  width : 100%;
-  height : initial;
-  object-fit : cover;
-  object-position : center center;
+
+.Promo {
+    width: 100%;
+    margin-top: 6rem;
 }
-a {
-  display : block;
-  text-decoration : none;
-  color : inherit;
-  font :  inherit;
+
+.Mission {
+    width: 100%;
+    min-height: 70vh;
+    background-color: var(--color-primary);
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0rem;
+
+    .Mission-media {
+        min-height: 100%;
+        background-color: black;
+
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: start;
+        align-items: start;
+
+        .Mission-media-img {
+            min-height: 100%;
+        }
+    }
+
+    .Mission-info {
+        width: 100%;
+        max-width: 37rem;
+        padding: 4rem 0rem 4rem 4rem;
+
+        display: flex;
+        flex-flow: column nowrap;
+        justify-content: start;
+        align-items: start;
+        gap: 3rem;
+
+        .Mission-title {
+            color: var(--color-secondary);
+            font-family: "Special Gothic Expanded One", sans-serif;
+            font-size: var(--typo-h0);
+        }
+
+        .Mission-stats {
+            width: 100%;
+
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+
+            .Mission-stats-item {
+                width: 100%;
+
+                display: flex;
+                flex-flow: column nowrap;
+                justify-content: start;
+                align-items: start;
+                gap: .75rem;
+
+                .Mission-stats-number {
+                    color: var(--color-alert);
+                    font-family: "Special Gothic Expanded One", sans-serif;
+                    font-size: var(--typo-h1);
+                }
+
+                .Mission-stats-label {
+                    color: var(--color-secondary);
+                    font-family: "Inter Tight", sans-serif;
+                    font-size: var(--typo-body);
+                }
+            }
+        }
+
+        .Button-m {
+            width: 100%;
+        }
+
+    }
 }
-p a {
-  display : inline;
+
+.Agenda {
+    width: 100%;
+
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5rem;
+
+    overflow: hidden;
+
+    .Agenda-nav {
+        min-width: 100vw;
+
+        display: grid;
+        grid-template-columns: 1.1fr .9fr;
+        gap: 0rem;
+
+        .Agenda-nav-clear {
+            width: 100%;
+        }
+
+        .Agenda-nav-wrapper {
+            width: 100%;
+            background-color: var(--color-primary);
+
+            display: flex;
+            flex-flow: row nowrap;
+            justify-content: start;
+            align-items: end;
+
+            .Page-short {
+                max-width: 32rem;
+            }
+        }
+
+    }
+
+    .Agenda-content{
+        width: 100%;
+        max-width: 1200px;
+
+        display: flex;
+        flex-flow: column nowrap;
+        justify-content: start;
+        align-items: start;
+        gap: 3rem;
+
+        .Agenda-title{
+            color: var(--color-primary);
+            font-family: "Montserrat", sans-serif;
+            font-size: var(--typo-body);
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .Agenda-galery{
+            width: 100%;
+
+            display: flex;
+            flex-flow: row nowrap;
+            justify-content: start;
+            align-items: start;
+            gap: 1.25rem;
+
+            .Agenda-galery-section{
+                display: flex;
+                flex-flow: row nowrap;
+                justify-content: start;
+                align-items: start;
+                gap: 1.25rem;
+            }
+        }
+    }
+
 }
-li , menu, summary {
-  list-style-type : none;
-}
-ol {
-  counter-reset : revert;
-}
-h1 , h2 , h3 , h4 , h5 , h6 , p , span , a , strong , blockquote , i , b , u , em , pre , code , mark , del {
-  font :  inherit;
-  line-height :  1em;
-  text-decoration :  none;
-  color : inherit;
-  overflow-wrap : break-word;
-  text-wrap : pretty;
-}
-mark {
-  background-color : transparent;
-}
-blockquote::before , blockquote::after , q::before , q::after {
-  content : none;
-}
-form , input , textarea , select , button , label {
-  font :  inherit;
-  hyphens : auto;
-  background-color : transparent;
-  color : inherit;
-  display : block;
-  appearance : none;
-}
-fieldset {
-  border : none;
-}
-::placeholder {
-  color : unset;
-}
-button , label {
-  cursor : pointer;
-}
-table , tr , td , th , tbody , thead , tfoot {
-  border-collapse : collapse;
-  border-spacing : 0;
-  font : inherit;
-}
-svg {
-  width : 100%;
-  height : initial;
-  display : block;
-  fill : currentColor;
-}
-body {
-  min-height : 100vh;
-  line-height : 1.5em;
-  color : inherit;
-  hyphens : auto;
-  font-smooth : always;
-  -webkit-font-smoothing : antialiased;
-  -moz-osx-font-smoothing : grayscale;
+
+.Blog{
+    width: 100%;
+    background-color: var(--color-tertiary);
+    margin-top: 6rem;
+    padding-bottom: 6.5rem;
+
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: start;
+    align-items: center;
+    gap: 1rem;
+
+    overflow: hidden;
+
+    .Blog-nav {
+        min-width: 100vw;
+
+        display: grid;
+        grid-template-columns: 1.2fr .8fr;
+        gap: 0rem;
+
+        .Blog-nav-clear {
+            width: 100%;
+        }
+
+        .Blog-nav-wrapper {
+            width: 100%;
+            background-color: var(--color-primary);
+
+            display: flex;
+            flex-flow: row nowrap;
+            justify-content: start;
+            align-items: end;
+
+            .Page-short {
+                max-width: 31rem;
+            }
+        }
+
+    }
+
+    .Blog-content{
+        width: 100%;
+
+        display: flex;
+        flex-flow: column nowrap;
+        justify-items: center;
+        align-items: center;
+        gap: 3rem;
+
+        .Blog-title{
+            width: 100%;
+            max-width: 1200px;
+            
+            color: var(--color-primary);
+            font-family: "Montserrat", sans-serif;
+            font-size: var(--typo-body);
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .Blog-galery{
+            width: 100%;
+
+            display: flex;
+            flex-flow: row nowrap;
+            justify-content: start;
+            align-items: start;
+
+            .Blog-galery-section{
+                min-width: 100%;
+
+                display: flex;
+                flex-flow: column nowrap;
+                justify-content: start;
+                align-items: center;
+
+                .Blog-galery-line{
+                    width: 100%;
+                    border-bottom: solid var(--color-primary) 1px;
+
+                    display: flex;
+                    flex-flow: row nowrap;
+                    justify-content: center;
+                    align-items: center;
+
+                    .Blog-galery-cut{
+                        width: 100%;
+                        max-width: 1200px;
+
+                        display: grid;
+                        grid-template-columns: 1fr 1fr;
+                    }
+                }
+            }
+        }
+    }
+
 }
