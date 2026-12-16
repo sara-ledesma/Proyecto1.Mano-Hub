@@ -408,11 +408,10 @@ font-family: "Montserrat", sans-serif;
     background-color: var(--color-primary);
     padding: 1rem 1.25rem;
 
-    display: flex;
-    flex-flow: row nowrap;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr 1.25rem;
     align-items: center;
-    gap: .625rem;
+    gap: 1rem;
 
     transition: all .3s ease;
 
@@ -427,6 +426,19 @@ font-family: "Montserrat", sans-serif;
         fill: var(--color-secondary);
 
         transition: all .3s ease;
+    }
+
+    @media (max-width: 480px) {
+        grid-template-columns: 1fr .75rem;
+        
+        .Button-m-label{
+            font-size: var(--typo-subbody);
+        }
+
+        .Icon-m {
+            width: 1rem;
+            height: 1rem;
+        }
     }
 }
 
@@ -488,12 +500,16 @@ font-family: "Montserrat", sans-serif;
     background-color: none;
     padding: 1rem 1rem;
 
+    display: flex;
+    flex-flow: row wrap;
     justify-content: center;
     align-items: start;
 
     .Button-m-label {
         color: var(--color-secondary);
         font-weight: 500;
+
+        text-align: center;
     }
 }
 
@@ -522,11 +538,10 @@ font-family: "Montserrat", sans-serif;
     padding: 2rem 1.25rem;
     border-right: solid var(--color-primary) 1px;
 
-    display: flex;
-    flex-flow: row nowrap;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr 1.25rem;
     align-items: center;
-    gap: .625rem;
+    gap: 1rem;
 
     transition: all .3s ease;
 
@@ -605,11 +620,10 @@ font-family: "Montserrat", sans-serif;
     padding: 3rem 2rem 3rem 7.5rem;
     border-bottom: solid var(--color-primary) .0625rem;
 
-    display: flex;
-    flex-flow: row nowrap;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr 2rem;
     align-items: center;
-    gap: .625rem;
+    gap: 1rem;
 
     transition: all .3s ease;
 
@@ -695,15 +709,14 @@ font-family: "Montserrat", sans-serif;
 /* COMPONENTES ******************/
 
 .Page-short {
-    width: 100%;
-    min-width: 28rem;
+    width: fit-content;
     background-color: var(--color-primary);
 
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-between;
     align-items: center;
-    gap: 1rem;
+    gap: 2.5rem;
 
     .Page-control {
         display: flex;
@@ -723,12 +736,60 @@ font-family: "Montserrat", sans-serif;
         font-size: var(--typo-subbody);
         font-weight: 500;
     }
+
+    @media (max-width: 480px) {
+        gap: 1.5rem;
+
+        .Page-control {
+            gap: 1rem;
+
+            .Icon-m {
+                width: 1rem;
+                height: 1rem;
+            }
+        }
+    }
+}
+
+.Page-short--left{
+    padding-left: 7.5rem;
+
+    @media (max-width: 1440px) {
+        padding-left: 5rem;
+    }
+
+    @media (max-width: 1200px) {
+        padding-left: 2.5rem;
+    }
+
+    @media (max-width: 768px) {
+        padding-left: 1rem;
+    }
+}
+
+.Page-short--right{
+    padding-right: 7.5rem;
+
+    @media (max-width: 1440px) {
+        padding-right: 5rem;
+    }
+
+    @media (max-width: 1200px) {
+        padding-right: 2.5rem;
+    }
+
+    @media (max-width: 768px) {
+        padding-right: 1rem;
+    }
 }
 
 .Status-bar {
     width: 100%;
-    min-height: 6px;
+    min-height: 8px;
     background-color: var(--color-secondary);
+
+    transform-origin: left;
+    transition: all 7s linear;
 }
 
 .Card-a {
@@ -740,7 +801,6 @@ font-family: "Montserrat", sans-serif;
 
     .Card-a-media {
         width: 100%;
-        min-height: 24rem;
         background-color: black;
 
         position: relative;
@@ -749,8 +809,7 @@ font-family: "Montserrat", sans-serif;
         transition: all .3s ease;
 
         .Card-a-img {
-            width: 100%;
-            min-height: 100%;
+            min-height: 24rem;
         }
 
         .Button-m {
@@ -796,7 +855,10 @@ font-family: "Montserrat", sans-serif;
     @media (max-width: 1200px) {
         
         .Card-a-media{
-            min-height: 18rem;
+
+            .Card-a-img{
+                min-height: 18rem;
+            }
         }
 
         .Card-a-info{
@@ -1007,245 +1069,65 @@ font-family: "Montserrat", sans-serif;
 .Promo {
     width: 100%;
 
-    position: relative;
-
-    .Promo-nav {
-        width: 100%;
-
-        display: flex;
-        flex-flow: column nowrap;
-        justify-content: start;
-        align-items: start;
-
-        position: absolute;
-        top: 0;
-        left: 0;
-        z-index: 1;
-
-        .Status-bar {
-            width: 100%;
-        }
-
-        .Promo-nav-wrapper {
-            background-color: var(--color-primary);
-            padding-left: 7.5rem;
-
-            display: grid;
-            flex-flow: row nowrap;
-            justify-content: start;
-            align-items: center;
-        }
-    }
-
-    .Promo-carroussel {
-        width: 100%;
+    .Promo-article {
+        min-width: 100%;
+        background-color: var(--color-media-gum);
 
         display: flex;
         flex-flow: row nowrap;
         justify-content: start;
-        align-items: start;
-        gap: 0rem;
+        align-items: center;
 
-        overflow: hidden;
-
-        .Promo-article {
-            min-width: 100%;
-            min-height: 23rem;
-            background-color: var(--color-primary);
+        .Promo-wrapper {
+            width: 70%;
+            min-height: 100%;
+            padding: 2.5rem 7.5rem 0rem;
 
             display: flex;
-            flex-flow: row nowrap;
-            justify-content: start;
-            align-items: center;
+            flex-flow: column nowrap;
+            justify-content: center;
+            align-items: start;
+            gap: 2rem;
 
-            .Promo-wrapper {
-                width: 70%;
-                min-height: 100%;
-                margin-top: 2rem;
-                padding: 1rem 7.5rem 1rem;
+            .Badge-l {
+                background-color: var(--color-media-canary);
 
-                display: flex;
-                flex-flow: column nowrap;
-                justify-content: center;
-                align-items: start;
-                gap: 1.4rem;
-
-                .Promo-title {
-                    color: var(--color-secondary);
-                    font-family: "Special Gothic Expanded One", sans-serif;
-                    font-size: var(--typo-h1);
-                }
-
-                .Promo-body {
-                    color: var(--color-secondary);
-                    font-family: "Inter Tight", sans-serif;
-                    font-size: var(--typo-h5);
-                    font-weight: 400;
-                }
-
-                .Badge-l {
-                    background-color: var(--color-alert);
-
-                    .Badge-l-label {
-                        color: var(--color-primary);
-                    }
-                }
-
-            }
-        }
-
-        .Promo-article--v1 {
-            background-color: var(--color-media-gum);
-
-            .Promo-wrapper {
-
-                .Promo-title {
-                    color: var(--color-media-canary);
-                }
-
-                .Promo-body {
-                    color: var(--color-media-canary);
-                }
-
-                .Badge-l {
-                    background-color: var(--color-media-canary);
-
-                    .Badge-l-label {
-                        color: var(--color-media-gum);
-                    }
-                }
-
-            }
-        }
-
-        .Promo-article--v2 {
-            background-color: var(--color-media-cerulean);
-
-            .Promo-wrapper {
-
-                .Promo-title {
-                    color: var(--color-media-lime);
-                }
-
-                .Promo-body {
-                    color: var(--color-media-lime);
-                }
-
-                .Badge-l {
-                    background-color: var(--color-media-lime);
-
-                    .Badge-l-label {
-                        color: var(--color-media-cerulean);
-                    }
+                .Badge-l-label {
+                    color: var(--color-media-gum);
                 }
             }
-        }
 
-        .Promo-article--v3 {
-            background-color: var(--color-media-rose);
-
-            .Promo-wrapper {
-
-                .Promo-title {
-                    color: var(--color-media-concrete);
-                }
-
-                .Promo-body {
-                    color: var(--color-media-concrete);
-                }
-
-                .Badge-l {
-                    background-color: var(--color-media-concrete);
-
-                    .Badge-l-label {
-                        color: var(--color-media-rose);
-                    }
-                }
+            .Promo-title {
+                color: var(--color-media-canary);
+                font-family: "Special Gothic Expanded One", sans-serif;
+                font-size: var(--typo-h1);
             }
-        }
 
-        .Promo-article--v4 {
-            background-color: var(--color-media-tangerine);
-
-            .Promo-wrapper {
-
-                .Promo-title {
-                    color: var(--color-media-sand);
-                }
-
-                .Promo-body {
-                    color: var(--color-media-sand);
-                }
-
-                .Badge-l {
-                    background-color: var(--color-media-sand);
-
-                    .Badge-l-label {
-                        color: var(--color-media-tangerine);
-                    }
-                }
-            }
-        }
-
-        .Promo-article--v5 {
-            background-color: var(--color-media-green);
-
-            .Promo-wrapper {
-
-                .Promo-title {
-                    color: var(--color-media-canary);
-                }
-
-                .Promo-body {
-                    color: var(--color-media-canary);
-                }
-
-                .Badge-l {
-                    background-color: var(--color-media-canary);
-
-                    .Badge-l-label {
-                        color: var(--color-media-green);
-                    }
-                }
+            .Promo-body {
+                color: var(--color-media-canary);
+                font-family: "Inter Tight", sans-serif;
+                font-size: var(--typo-h5);
+                font-weight: 400;
             }
         }
     }
 
     @media (max-width: 1440px) {
 
-        .Promo-nav{
-
-            .Promo-nav-wrapper{
-                padding-left: 5rem;
-            }
-        }
-
-        .Promo-carroussel{
-
             .Promo-article{
 
                 .Promo-wrapper{
-                    padding: 1rem 5rem 1rem;
+                    padding: 2.5rem 5rem 0rem;
                 }
             }
-        }
     }
     
     @media (max-width: 1200px) {
 
-        .Promo-nav{
-
-            .Promo-nav-wrapper{
-                padding-left: 2.5rem;
-            }
-        }
-
-        .Promo-carroussel{
-
             .Promo-article{
 
                 .Promo-wrapper{
-                    padding: 1rem 2.5rem 1rem;
+                    padding: 2rem 2.5rem 0rem;
 
                     .Promo-title{
                         font-size: var(--typo-h2);
@@ -1256,43 +1138,56 @@ font-family: "Montserrat", sans-serif;
                     }
                 }
             }
-        }
     }
     
     @media (max-width: 768px) {
 
-        .Promo-nav{
+            .Promo-article{
+                flex-flow: column nowrap;
 
-            .Promo-nav-wrapper{
-                padding-left: 1rem;
+                .Promo-wrapper{
+                    width: 100%;
+                    padding: 2.5rem 1rem 0rem;
+                    gap: 1.5rem;
+
+                    /* .Promo-title{
+                        font-size: var(--typo-h3);
+                    }
+
+                    .Promo-body{
+                        font-size: var(--typo-h6);
+                    } */
+                }
+
+                .Promo-media{
+                    min-height: 20rem;
+                }
             }
         }
 
-        .Promo-carroussel{
+        @media (max-width: 480px) {
 
             .Promo-article{
 
                 .Promo-wrapper{
-                    padding: 1rem;
+                    width: 100%;
+                    padding: 1.5rem 1rem 0rem;
+                    gap: 1.5rem;
 
                     .Promo-title{
                         font-size: var(--typo-h3);
                     }
 
                     .Promo-body{
-                        font-size: var(--typo-body);
+                        font-size: var(--typo-h6);
                     }
+                }
 
-                    .Badge-l {
-
-                        .Badge-l-label {
-                            font-size: var(--typo-subbody);
-                        }
-                    }
+                .Promo-media{
+                    min-height: 15rem;
                 }
             }
         }
-    }
 }
 
 .Preview-m {
@@ -1340,9 +1235,8 @@ font-family: "Montserrat", sans-serif;
     padding: 2rem 2rem 2rem 7.5rem;
     border-bottom: solid var(--color-primary) 1px;
 
-    display: flex;
-    flex-flow: row nowrap;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr 2rem;
     align-items: center;
     gap: 1.25rem;
 
@@ -2101,16 +1995,20 @@ font-family: "Montserrat", sans-serif;
                 flex-flow: column nowrap;
                 justify-content: center;
                 align-items: start;
-                gap: .75rem;
+                gap: 1rem .75rem;
 
                 .Footer-utility-item{
+
+                    .Footer-utility-credits{
+                        line-height: 1.4;
+                    }
 
                     .Footer-utility-list {
                         display: flex;
                         flex-flow: row wrap;
                         justify-content: start;
                         align-items: start;
-                        gap: 1.5rem;
+                        gap: .5rem 1.5rem;
                     }
                 }
             }

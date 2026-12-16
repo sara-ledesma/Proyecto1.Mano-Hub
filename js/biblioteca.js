@@ -69,9 +69,9 @@ links.forEach((_,i)=>{
         })
         links[i].classList.add(`isActive`)
 
-        cross[i].classList.add(`isActive`)
+        cross.classList.add(`isActive`)
 
-        megamenu[i].classList.add(`isOpen`)
+        megamenu.classList.add(`isOpen`)
 
         sections.forEach((_,i)=>{
             sections[i].classList.remove(`isVisible`)
@@ -86,34 +86,59 @@ cross.addEventListener(`click`, (e)=>{
         links[i].classList.remove(`isActive`)
     })
 
-    cross[i].classList.remove(`isActive`)
+    cross.classList.remove(`isActive`)
 
-    megamenu[i].classList.remove(`isOpen`)
+    megamenu.classList.remove(`isOpen`)
 
 })
 
 
 
+/* Hero slider, Projects slider, Promo slider & Works slider */
 
+//Escribir...
 
+let img = 0
 
-/* PAGE SHORT */
+const carrousselImg = document.querySelectorAll(`.Carroussel-img`)
+const carrousselWrapper = document.querySelector(`.Carroussel-wrapper`)
+const pageNext = document.querySelector(`.Page-btn--next`)
+const pagePrev = document.querySelector(`.Page-btn--prev`)
+const pageSpanActual = document.querySelector(`.Page-span--actual`)
+const pageSpanTotal = document.querySelector(`.Page-span--total`)
+const statusBar = document.querySelector(`.Status-bar`)
+console.log({carrousselImg,carrousselWrapper,pageNext,pagePrev,pageSpanActual,pageSpanTotal,statusBar})
 
-//Escribir frase...
+carrousselWrapper.style.width = `${100 * carrousselImg.length}%`
+carrousselWrapper.style.gridTemplateColumns = `repeat(${carrousselImg.length}, 1fr)`
 
-const sliderImg = document.querySelectorAll(`.Slider-img`)
-const sliderNext = document.querySelector(`.Slider-next`)
-const sliderPrev = document.querySelector(`.Slider-prev`)
-const sliderSpanActual = document.querySelector(`.Slider-span`)
-const sliderStatus = document.querySelector(`.Slider-status`)
+pageSpanTotal.innerHTML = carrousselImg.length
 
-sliderSpanTotal.innerHTML = sliderImg.length
+const carrousselNext = ()=>{
+    img++
+ 
+    if(img >= carrousselImg.length){
+        img = 0
+    }
+    carrousselWrapper.style.translate = `-${img * (100 / carrousselImg.length)}%`
+    pageSpanActual.innerHTML = img + 1
+    statusBar.style.transform = `scaleX(${img * (100 / carrousselImg.length)}%)`
+}
 
-let index = 0
+pageNext.addEventListener(`click`, carrousselNext)
+setInterval(carrousselNext, 7000)
 
-sliderNext.addEventListener(`click`, ()=>{
-    index++
+/* const carrousselPrev = ()=>{
+    img--
+ 
+    if(img <= carrousselImg.length){
+        img = carrousselImg.length
+    }
+    carrousselWrapper.style.translate = `${img * (100 / carrousselImg.length)}%`
+    pageSpanActual.innerHTML = img - 1
+    statusBar.style.transform = `scaleX(0)`
+}
 
-    sliderSpanActual.innerHTML = index
-    sliderStatus.styleSheets.transform = `scaleX(${index / sliderImg.length})`
-})
+pagePrev.addEventListener(`click`, carrousselPrev)
+setInterval(carrousselPrev, 0)
+ */
