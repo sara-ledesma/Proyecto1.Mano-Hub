@@ -358,7 +358,7 @@
     @media (max-width: 768px) {
         margin-top: 4.5rem;
 
-        gap: 6rem;
+        gap: 4rem;
 
         .Portfolio-offer {
             width: 100vw;
@@ -510,6 +510,28 @@
             padding: 3rem 1rem;
         }
     }
+
+    @media (max-width: 480px) {
+
+        .Mission-info {
+            padding: 2rem 1rem;
+            
+            .Mission-title{
+                font-size: var(--typo-h3);
+            }
+
+            .Mission-stats {
+                gap: 1rem;
+
+                .Mission-stats-item {
+
+                    .Mission-stats-number {
+                        font-size: var(--typo-h4);
+                    }
+                }
+            }
+        }
+    }
 }
 
 .Agenda {
@@ -597,6 +619,7 @@
     @media (max-width: 768px) {
 
         .Agenda-content {
+            gap: 2rem;
 
             .Agenda-title {
                 padding: 0rem 1rem;
@@ -613,8 +636,8 @@
 .Blog {
     width: 100%;
     background-color: var(--color-tertiary);
-    margin: 4rem 0rem 8rem;
-    padding-bottom: 6rem;
+    margin: 4rem 0rem 0rem;
+    padding-bottom: 9rem;
 
     display: flex;
     flex-flow: column nowrap;
