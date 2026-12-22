@@ -1489,6 +1489,8 @@ font-family: "Montserrat", sans-serif;
             justify-content: center;
             align-items: center;
 
+            overflow: hidden;
+
             .Header-utility-wrapper {
                 width: 100%;
                 padding: .75rem 7.5rem;
