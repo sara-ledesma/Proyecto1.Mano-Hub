@@ -1,4 +1,4 @@
-'use strict'
+'use strict';
 
 
 /* PROJECTS SLIDER */
@@ -20,27 +20,26 @@
     //barra horizontal que representa en tiempo real el estado del temporizador (si 7s = width: 100%; si 0s = width: 0%;) --> prioriza la circulación automática, y tamibén responde a la manual (completar + reset)
 
 
-// !! ALTERNATIVA:
-    //simple carroussel de control manual a base de botones prev y next, sin temporizador ni barra de estado/tiempo del mismo.
-
-
 let img = 0
 
-const carrousselImg = document.querySelectorAll(`.Carroussel-img`)
-const carrousselWrapper = document.querySelector(`.Carroussel-wrapper`)
-const pageNext = document.querySelector(`.Page-btn--next`)
-const pagePrev = document.querySelector(`.Page-btn--prev`)
-const pageSpanActual = document.querySelector(`.Page-span--actual`)
-const pageSpanTotal = document.querySelector(`.Page-span--total`)
-const statusBar = document.querySelector(`.Status-bar`)
-console.log({carrousselImg,carrousselWrapper,pageNext,pagePrev,pageSpanActual,pageSpanTotal,statusBar})
+const projects = document.querySelector(`.Portfolio-projects`)
+const carrousselImg = projects.querySelectorAll(`.Carroussel-img`)
+const carrousselWrapper = projects.querySelector(`.Carroussel-wrapper`)
+const pageNext = projects.querySelector(`.Page-btn--next`)
+const pagePrev = projects.querySelector(`.Page-btn--prev`)
+const pageSpanActual = projects.querySelector(`.Page-span--actual`)
+const pageSpanTotal = projects.querySelector(`.Page-span--total`)
+const statusBar = projects.querySelector(`.Status-bar`)
+
+console.log({projects,carrousselImg,carrousselWrapper,pageNext,pagePrev,pageSpanActual,pageSpanTotal,statusBar})
 
 carrousselWrapper.style.width = `${100 * carrousselImg.length}%`
 carrousselWrapper.style.gridTemplateColumns = `repeat(${carrousselImg.length}, 1fr)`
-
 pageSpanTotal.innerHTML = carrousselImg.length
+statusBar.classList.add(`isTransform`)
 
 const carrousselNext = ()=>{
+    statusBar.classList.remove(`isTransform`)
     img++
  
     if(img >= carrousselImg.length){
@@ -48,23 +47,35 @@ const carrousselNext = ()=>{
     }
     carrousselWrapper.style.translate = `-${img * (100 / carrousselImg.length)}%`
     pageSpanActual.innerHTML = img + 1
-    statusBar.style.transform = `scaleX(100%)`
+    setTimeout(()=>{
+        statusBar.classList.add(`isTransform`)
+    }, 100)
 }
 
-pageNext.addEventListener(`click`, carrousselNext)
-setInterval(carrousselNext, 7000)
-
 const carrousselPrev = ()=>{
+    statusBar.classList.remove(`isTransform`)
     img--
  
     if(img < 0){
-        img = carrousselImg.length
+        img = carrousselImg.length - 1
     }
-    carrousselWrapper.style.translate = `${100 / carrousselImg.length}%`
-    pageSpanActual.innerHTML = img
-    statusBar.style.width = `0%`
-    statusBar.style.transition = `all .1s linear`
+    carrousselWrapper.style.translate = `-${img * (100 / carrousselImg.length)}%`
+    pageSpanActual.innerHTML = img + 1
+    setTimeout(()=>{
+        statusBar.classList.add(`isTransform`)
+    }, 0)
 }
 
+pageNext.addEventListener(`click`, carrousselNext)
 pagePrev.addEventListener(`click`, carrousselPrev)
-setInterval(carrousselNext, 7000)
+
+
+let intervalo = setInterval(carrousselNext, 7000)
+
+projects.addEventListener(`mouseover`, ()=>{
+    clearInterval(intervalo)
+})
+
+projects.addEventListener(`mouseout`, ()=>{
+    intervalo = setInterval(carrousselNext, 7000)
+})

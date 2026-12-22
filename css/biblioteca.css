@@ -41,7 +41,23 @@
     --typo-h1: 3rem;
     --typo-h0: 3.5rem;
     --typo-hero: 6rem;
+
+    /* VARIABLES - ESTILOS ********/
+    --border-width-1: 1px;
 }
+
+/* DESCARGANDO */
+@font-face{
+    font-family: "Inter Tight";
+    src: url(fonts/InterTight.ttf);
+}
+
+/* TODO DE UNA */
+/* GOOGLE WEBFONTS HELPER */
+/*
+1. copiar codigo CSS 
+2. descargar en carpeta
+*/
 
 *,
 *::before,
@@ -230,7 +246,7 @@ font-family: "Montserrat", sans-serif;
 .Icon-s {
     width: 1rem;
     height: 1rem;
-    scale: 1/1;
+    flex-shrink: 0;
 
     fill: var(--color-secondary);
 }
@@ -238,7 +254,7 @@ font-family: "Montserrat", sans-serif;
 .Icon-m {
     width: 1.5rem;
     height: 1.5rem;
-    scale: 1/1;
+    flex-shrink: 0;
 
     fill: var(--color-secondary);
 }
@@ -246,7 +262,7 @@ font-family: "Montserrat", sans-serif;
 .Icon-l {
     width: 2rem;
     height: 2rem;
-    scale: 1/1;
+    flex-shrink: 0;
 
     fill: var(--color-secondary);
 }
@@ -262,7 +278,7 @@ font-family: "Montserrat", sans-serif;
     align-items: center;
     gap: .625rem;
 
-    transition: all .3s ease;
+    transition: text-decoration .3s ease;
 
     .Link-s-label {
         color: var(--color-secondary);
@@ -271,7 +287,7 @@ font-family: "Montserrat", sans-serif;
     }
 
     .Icon-s--drop {
-        transition: all .2s ease;
+        transition: transform .2s ease;
     }
 }
 
@@ -365,7 +381,7 @@ font-family: "Montserrat", sans-serif;
     justify-content: center;
     align-items: center;
 
-    transition: all .3s ease;
+    transition: background-color .3s ease;
 }
 
 .Button-icon:hover {
@@ -382,13 +398,6 @@ font-family: "Montserrat", sans-serif;
     .Icon-l {
         fill: var(--color-primary);
     }
-}
-
-#Top-button {
-    position: absolute;
-    top: 0;
-    opacity: 0;
-    pointer-events: none;
 }
 
 .Back-top {
@@ -442,7 +451,7 @@ font-family: "Montserrat", sans-serif;
     align-items: center;
     gap: 1rem;
 
-    transition: all .3s ease;
+    transition: background-color .3s ease;
 
     .Button-m-label {
         color: var(--color-secondary);
@@ -454,7 +463,7 @@ font-family: "Montserrat", sans-serif;
     .Icon-m {
         fill: var(--color-secondary);
 
-        transition: all .3s ease;
+        transition: transform .3s ease;
     }
 
     @media (max-width: 480px) {
@@ -565,14 +574,14 @@ font-family: "Montserrat", sans-serif;
     min-height: 100%;
     background-color: var(--color-tertiary);
     padding: 2rem 1.25rem;
-    border-right: solid var(--color-primary) 1px;
+    border-right: solid var(--color-primary) var(--border-width-1);
 
     display: grid;
     grid-template-columns: 1fr 1.5rem;
     align-items: center;
     gap: 1rem;
 
-    transition: all .3s ease;
+    transition: background-color .3s ease;
 
     .Button-l-label {
         color: var(--color-primary);
@@ -584,7 +593,7 @@ font-family: "Montserrat", sans-serif;
     .Icon-m {
         fill: var(--color-primary);
 
-        transition: all .3s ease;
+        transition: transform .3s ease;
     }
 
     @media (max-width: 1440px) {}
@@ -654,7 +663,7 @@ font-family: "Montserrat", sans-serif;
     align-items: center;
     gap: 1rem;
 
-    transition: all .3s ease;
+    transition: background-color .3s ease;
 
     .Button-xl-label {
         color: var(--color-primary);
@@ -665,7 +674,7 @@ font-family: "Montserrat", sans-serif;
     .Icon-l {
         fill: var(--color-primary);
 
-        transition: all .3s ease;
+        transition: transform .3s ease;
     }
 
     @media (max-width: 1440px) {
@@ -823,7 +832,13 @@ font-family: "Montserrat", sans-serif;
     background-color: var(--color-secondary);
 
     transform-origin: left;
-    transition: all 7s linear;
+    transform: scaleX(0%);
+
+
+    &.isTransform{
+        transition: all 7s linear;
+        transform: scaleX(100%);
+    }
 }
 
 .Card-a {
@@ -838,9 +853,6 @@ font-family: "Montserrat", sans-serif;
         background-color: black;
 
         position: relative;
-
-        overflow: hidden;
-        transition: all .3s ease;
 
         .Card-a-img {
             min-height: 24rem;
@@ -927,7 +939,8 @@ font-family: "Montserrat", sans-serif;
 }
 
 .Card-b {
-    min-width: 24rem;
+    min-width: 23rem;
+    max-width: 24rem;
 
     display: flex;
     flex-flow: column nowrap;
@@ -935,7 +948,7 @@ font-family: "Montserrat", sans-serif;
     align-items: start;
     gap: 0rem;
 
-    transition: all .3s ease;
+    transition: background-color .3s ease;
 
     .Card-b-media {
         min-width: 100%;
@@ -945,7 +958,7 @@ font-family: "Montserrat", sans-serif;
         position: relative;
 
         overflow: hidden;
-        transition: all .3s ease;
+        transition: transform .3s ease;
 
         .Card-b-img {
             min-width: 100%;
@@ -958,7 +971,7 @@ font-family: "Montserrat", sans-serif;
             right: 0;
 
             .Icon-m {
-                transition: all .3s ease;
+                transition: transform .3s ease;
             }
         }
 
@@ -1055,7 +1068,7 @@ font-family: "Montserrat", sans-serif;
 
 .Card-c {
     /* PROFES */
-    width: 256px;
+    min-width: 256px;
 
     display: flex;
     flex-flow: column nowrap;
@@ -1071,7 +1084,7 @@ font-family: "Montserrat", sans-serif;
         position: relative;
 
         overflow: hidden;
-        transition: all .3s ease;
+        transition: transform .3s ease;
 
         .Card-c-img {
             width: 100%;
@@ -1240,15 +1253,13 @@ font-family: "Montserrat", sans-serif;
 .Preview-m {
     width: 100%;
     padding: 1.25rem 1.25rem 1.25rem 2.5rem;
-    border-bottom: solid var(--color-primary) 1px;
+    border-bottom: solid var(--color-primary) var(--border-width-1);
 
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-between;
     align-items: center;
     gap: .75rem;
-
-    transition: all .3s ease;
 
     .Preview-m-info {
         display: flex;
@@ -1280,14 +1291,14 @@ font-family: "Montserrat", sans-serif;
     width: 100%;
     height: 100%;
     padding: 2rem 2rem 2rem 7.5rem;
-    border-bottom: solid var(--color-primary) 1px;
+    border-bottom: solid var(--color-primary) var(--border-width-1);
 
     display: grid;
     grid-template-columns: 1fr 2rem;
     align-items: center;
     gap: 1.25rem;
 
-    transition: all .3s ease;
+    transition: background-color .3s ease;
 
     .Preview-l-info {
         display: flex;
@@ -1344,10 +1355,6 @@ font-family: "Montserrat", sans-serif;
     background-color: var(--color-accent);
 }
 
-.Preview-l:active {
-    background-color: var(--color-accent);
-}
-
 .Preview-l--reverse {
     padding: 2rem 7.5rem 2rem 2rem;
 
@@ -1365,7 +1372,7 @@ font-family: "Montserrat", sans-serif;
 }
 
 .Preview-l--drop {
-    border-bottom: solid var(--color-primary) 1px;
+    border-bottom: solid var(--color-primary) var(--border-width-1);
     padding: 1.25rem 0rem;
 
     .Preview-l-info {
@@ -1642,7 +1649,7 @@ font-family: "Montserrat", sans-serif;
                         .Header-menu {
                             width: 100%;
                             padding: 0rem;
-                            border-top: solid var(--color-primary) 1px;
+                            border-top: solid var(--color-primary) var(--border-width-1);
 
                             display: flex;
                             flex-flow: column nowrap;
@@ -1657,12 +1664,14 @@ font-family: "Montserrat", sans-serif;
                                     width: 100%;
                                     background-color: var(--color-bg);
                                     padding: 2rem 2.5rem;
-                                    border-bottom: solid var(--color-primary) 1px;
+                                    border-bottom: solid var(--color-primary) var(--border-width-1);
 
                                     display: flex;
                                     flex-flow: row wrap;
                                     justify-content: space-between;
                                     align-items: center;
+
+                                    transition: background-color .3s ease;
 
                                     .Button-m-label {
                                         color: var(--color-primary);
@@ -1676,7 +1685,7 @@ font-family: "Montserrat", sans-serif;
                                         display: block;
                                         fill: var(--color-primary);
 
-                                        transition: all .3s ease;
+                                        transition: transform .3s ease;
                                     }
                                 }
 
@@ -1687,10 +1696,6 @@ font-family: "Montserrat", sans-serif;
                                         transform: translateX(10px);
                                     }
                                 }
-
-                                /* .Button-m--menu:active{
-                                    background: none;
-                                } */ /* QUITAR RESIDUO COLOR `ALERT` TRAS ACTIVE STATUS, pero no funciona ?? */
                             }
                         }
                     }
@@ -1796,7 +1801,7 @@ font-family: "Montserrat", sans-serif;
 
                 display: none;
 
-                transition: all .3s ease;
+                transition: transform .3s ease;
 
                 .Icon-m{
                     fill: var(--color-primary);
@@ -2149,7 +2154,7 @@ font-family: "Montserrat", sans-serif;
                         background-color: var(--color-primary);
                         padding: .625rem;
 
-                        transition: all .3s ease;
+                        transition: background-color .3s ease;
 
                     }
 

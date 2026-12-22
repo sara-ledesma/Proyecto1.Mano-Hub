@@ -5,7 +5,7 @@
     z-index: 0;
 
     .Hero-article {
-        min-width: 100vw;
+        width: 100%;
         background-color: var(--color-media-green);
 
         display: grid;
@@ -170,11 +170,11 @@
 
                 .Button-l {
                     border-right: none;
-                    border-bottom: solid var(--color-primary) 1px;
+                    border-bottom: solid var(--color-primary) var(--border-width-1);
                 }
 
                 .Button-l--column {
-                    border-right: solid var(--color-primary) 1px;
+                    border-right: solid var(--color-primary) var(--border-width-1);
                 }
             }
         }
@@ -287,7 +287,7 @@
                 }
             }
 
-            .Projects-carroussel {
+            .Carroussel {
                 width: 100%;
 
                 overflow: hidden;
@@ -301,7 +301,7 @@
                     translate: 0%;
                     transition: all .3s ease;
 
-                    .Card-a {
+                    .Carroussel-img {
                         min-width: 100%;
                     }
                 }
@@ -691,7 +691,7 @@
 
             .Blog-galery-section {
                 min-width: 100%;
-                border-top: solid var(--color-primary) 1px;
+                border-top: solid var(--color-primary) var(--border-width-1);
 
                 display: grid;
                 grid-template-columns: 1fr 1fr;

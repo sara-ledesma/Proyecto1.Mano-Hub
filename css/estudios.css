@@ -122,11 +122,11 @@
 
                 .Button-l {
                     border-right: none;
-                    border-bottom: solid var(--color-primary) 1px;
+                    border-bottom: solid var(--color-primary) var(--border-width-1);
                 }
 
                 .Button-l--column {
-                    border-right: solid var(--color-primary) 1px;
+                    border-right: solid var(--color-primary) var(--border-width-1);
                 }
             }
         }

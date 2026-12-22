@@ -1,4 +1,4 @@
-'use strict'
+'use strict';
 
 
 /* HEADER Y MEGAMENU ***********/
@@ -122,17 +122,17 @@
 
 /* SOLUCIÓN **********/
 
-/* ((header)=>{ */ // IIFE not working?? + DOCLE CLICK FOR ACTIVATING EACH BUTTON/SCRIPT, BUT IF NOT DOBLE = NOT WORKING; WHY??
-const header = document.querySelector(`.Header`)
-const links = header.querySelectorAll(`.Header-menu-link`)
-const linksMenu = header.querySelector(`.Header-main-menu`)
-const cross = header.querySelector(`.Header--close`)
-const hambur = header.querySelector(`.Header--hambur`)
-const megamenu = header.querySelector(`.Header-megamenu`)
-const sections = header.querySelectorAll(`.Megamenu-section`)
-const backs = header.querySelectorAll(`.Header--back`)
-
-const quitarActivos = ()=>{
+(()=>{
+    const header = document.querySelector(`.Header`)
+    const links = header.querySelectorAll(`.Header-menu-link`)
+    const linksMenu = header.querySelector(`.Header-main-menu`)
+    const cross = header.querySelector(`.Header--close`)
+    const hambur = header.querySelector(`.Header--hambur`)
+    const megamenu = header.querySelector(`.Header-megamenu`)
+    const sections = header.querySelectorAll(`.Megamenu-section`)
+    const backs = header.querySelectorAll(`.Header--back`)
+    
+    const quitarActivos = ()=>{
 
     links.forEach((_,i)=>{
         links[i].classList.remove(`isActive`)
@@ -141,63 +141,36 @@ const quitarActivos = ()=>{
     sections.forEach((_,i)=>{
         sections[i].classList.remove(`isVisible`)
     })
-}
-
-const abrirMegamenu = ()=>{
-
-    links.forEach((_,i)=>{
+    }
+    
+    const abrirMegamenu = ((_,i)=>{
         links[i].addEventListener(`click`, ()=>{
-
             quitarActivos()
-        
             links[i].classList.add(`isActive`)
-        
             cross.classList.add(`isActive`)
-        
             megamenu.classList.add(`isOpen`)
-
             sections[i].classList.add(`isVisible`)
         })
     })
-}
-
-const cerrarMegamenu = ()=>{
-
-    cross.addEventListener(`click`, ()=>{
-
+    
+    const cerrarMegamenu = ()=>{
         quitarActivos()
-
         linksMenu.classList.remove(`isOpen`)
-
         cross.classList.remove(`isActive`)
-
         megamenu.classList.remove(`isOpen`)
-
         hambur.classList.add(`isActive`)
-    })
-}
-
-const shrinkMegamenu = ()=>{
-
-    hambur.addEventListener(`click`, (e)=>{
-
+    }
+    
+    const shrinkMegamenu = ()=>{
         linksMenu.classList.add(`isOpen`)
-
-        abrirMegamenu()
-
-        cross.classList.add(`isActive`)
-
+        links.forEach( abrirMegamenu )
+        cross.classList.add(`isActive`) 
         hambur.classList.remove(`isActive`)
-    })
-}
-
-links.forEach((_,i)=>{
-    links[i].addEventListener(`click`, abrirMegamenu)})
-
-cross.addEventListener(`click`, cerrarMegamenu)
-
-hambur.addEventListener(`click`, shrinkMegamenu)
-
-backs.forEach((_,i)=>{
-    backs[i].addEventListener(`click`, quitarActivos)})
-/* })(); */
+    }
+    
+    links.forEach( abrirMegamenu )
+    cross.addEventListener(`click`, cerrarMegamenu)
+    hambur.addEventListener(`click`, shrinkMegamenu)
+    backs.forEach((_,i)=>{
+        backs[i].addEventListener(`click`, quitarActivos)})
+})();
